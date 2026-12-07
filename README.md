@@ -47,4 +47,4 @@ A solução integra técnicas de **Ciência de Dados em Python** para limpeza, t
 ## 🔗 Links de Evidências do Trabalho
 
 * **Repositório GitHub:** [https://github.com/indiarasantos/analise-financeira-caminhos-da-cigana/]
-* **Vídeo Demonstrativo de Aplicação Prática (até 5 min):** [Inserir aqui o link do seu vídeo no YouTube ou Google Drive]
+* **Vídeo Demonstrativo de Aplicação Prática (até 5 min):** [https://youtube.com/shorts/3Ay3fnj9tWM?si=9skV55U0GbQsPaSf)]
