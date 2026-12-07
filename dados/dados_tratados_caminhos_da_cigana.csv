@@ -1,0 +1,1090 @@
+﻿Data,Data_Dia,Ano_Mes,Dia_Semana,Hora,Tipo,Status,Categoria_Limpa,Categoria_Original,Descricao_Limpa,Forma_Pagamento_Limpa,Valor (R$),Valor_Assinado_Pago,Outlier_IQR
+2026-10-05 18:34:22,2026-10-05,2026-10,Seg,18,Saída,Pago,Retirada de caixa,Retirada de caixa,Velas,Dinheiro,82.84,-82.84,Não
+2026-10-05 18:34:00,2026-10-05,2026-10,Seg,18,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-10-05 18:33:41,2026-10-05,2026-10,Seg,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.5,5.5,Não
+2026-10-05 18:33:22,2026-10-05,2026-10,Seg,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-10-05 15:29:56,2026-10-05,2026-10,Seg,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,22.0,22.0,Não
+2026-10-05 15:19:11,2026-10-05,2026-10,Seg,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,74.86,74.86,Sim (Entrada Paga)
+2026-10-05 13:48:09,2026-10-05,2026-10,Seg,13,Entrada,Pago,Venda,Venda,Venda,Transferência,5.5,5.5,Não
+2026-10-05 13:41:47,2026-10-05,2026-10,Seg,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.0,1.0,Não
+2026-10-05 13:40:10,2026-10-05,2026-10,Seg,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.99,16.99,Não
+2026-10-05 13:21:05,2026-10-05,2026-10,Seg,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.99,4.99,Não
+2026-10-05 10:40:23,2026-10-05,2026-10,Seg,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.1,20.1,Não
+2026-10-05 10:39:03,2026-10-05,2026-10,Seg,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.72,3.72,Não
+2026-10-03 13:32:02,2026-10-03,2026-10,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-10-02 17:54:44,2026-10-02,2026-10,Sex,17,Entrada,Pago,Venda,Venda,Venda,Transferência,65.0,65.0,Sim (Entrada Paga)
+2026-10-02 16:34:16,2026-10-02,2026-10,Sex,16,Entrada,Pago,Venda,Venda,Venda,Transferência,16.7,16.7,Não
+2026-10-02 16:07:07,2026-10-02,2026-10,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,8.2,8.2,Não
+2026-10-02 16:06:48,2026-10-02,2026-10,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,12.3,12.3,Não
+2026-10-02 16:06:15,2026-10-02,2026-10,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.1,4.1,Não
+2026-10-02 16:05:44,2026-10-02,2026-10,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,8.2,8.2,Não
+2026-10-02 16:03:57,2026-10-02,2026-10,Sex,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,26.0,26.0,Não
+2026-10-01 17:53:07,2026-10-01,2026-10,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.0,1.0,Não
+2026-10-01 17:06:52,2026-10-01,2026-10,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-10-01 15:38:24,2026-10-01,2026-10,Qui,15,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,17.49,17.49,Não
+2026-10-01 13:06:32,2026-10-01,2026-10,Qui,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,13.98,13.98,Não
+2026-09-30 16:51:34,2026-09-30,2026-09,Qua,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-09-30 16:36:41,2026-09-30,2026-09,Qua,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.5,1.5,Não
+2026-09-30 15:39:48,2026-09-30,2026-09,Qua,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,5.99,5.99,Não
+2026-09-30 13:59:03,2026-09-30,2026-09,Qua,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.0,20.0,Não
+2026-09-30 13:12:15,2026-09-30,2026-09,Qua,13,Entrada,Pago,Venda,Venda,Venda,Transferência,13.5,13.5,Não
+2026-09-29 18:01:28,2026-09-29,2026-09,Ter,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,20.0,20.0,Não
+2026-09-29 16:10:31,2026-09-29,2026-09,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,2.0,2.0,Não
+2026-09-29 15:48:44,2026-09-29,2026-09,Ter,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,15.0,15.0,Não
+2026-09-29 13:22:36,2026-09-29,2026-09,Ter,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,11.5,11.5,Não
+2026-09-29 09:46:02,2026-09-29,2026-09,Ter,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,70.0,70.0,Sim (Entrada Paga)
+2026-09-29 09:33:54,2026-09-29,2026-09,Ter,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.84,8.84,Não
+2026-09-28 11:43:52,2026-09-28,2026-09,Seg,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,23.49,23.49,Não
+2026-09-28 11:04:39,2026-09-28,2026-09,Seg,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-09-28 10:46:53,2026-09-28,2026-09,Seg,10,Entrada,Pago,Venda,Venda,Venda,Transferência,22.99,22.99,Não
+2026-09-26 17:24:55,2026-09-26,2026-09,Sáb,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,9.0,9.0,Não
+2026-09-26 17:22:23,2026-09-26,2026-09,Sáb,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,12.0,12.0,Não
+2026-09-26 17:18:05,2026-09-26,2026-09,Sáb,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Sem descrição,Dinheiro,10.0,-10.0,Não
+2026-09-26 17:04:06,2026-09-26,2026-09,Sáb,17,Entrada,Pago,Venda,Venda,Venda,Transferência,6.0,6.0,Não
+2026-09-26 15:55:17,2026-09-26,2026-09,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,3.0,3.0,Não
+2026-09-26 15:55:08,2026-09-26,2026-09,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,3.0,3.0,Não
+2026-09-26 15:54:51,2026-09-26,2026-09,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.0,5.0,Não
+2026-09-26 15:51:01,2026-09-26,2026-09,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.6,1.6,Não
+2026-09-26 15:00:02,2026-09-26,2026-09,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-09-26 13:52:58,2026-09-26,2026-09,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.0,5.0,Não
+2026-09-26 13:46:51,2026-09-26,2026-09,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Transferência,1.5,1.5,Não
+2026-09-26 13:46:38,2026-09-26,2026-09,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,24.5,24.5,Não
+2026-09-25 12:13:34,2026-09-25,2026-09,Sex,12,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,8.2,8.2,Não
+2026-09-25 12:06:51,2026-09-25,2026-09,Sex,12,Entrada,Pago,Venda,Venda,Venda,"Crédito do cliente, Dinheiro",16.4,16.4,Não
+2026-09-25 12:05:33,2026-09-25,2026-09,Sex,12,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,28.8,28.8,Não
+2026-09-25 12:05:01,2026-09-25,2026-09,Sex,12,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.4,16.4,Não
+2026-09-25 12:04:33,2026-09-25,2026-09,Sex,12,Entrada,Pago,Venda,Venda,Venda,Transferência,8.5,8.5,Não
+2026-09-25 12:04:20,2026-09-25,2026-09,Sex,12,Entrada,Pago,Venda,Venda,Venda,Transferência,9.7,9.7,Não
+2026-09-25 12:02:46,2026-09-25,2026-09,Sex,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,6.0,6.0,Não
+2026-09-25 12:02:38,2026-09-25,2026-09,Sex,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,56.5,56.5,Sim (Entrada Paga)
+2026-09-25 11:40:42,2026-09-25,2026-09,Sex,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,6.0,6.0,Não
+2026-09-25 11:38:35,2026-09-25,2026-09,Sex,11,Entrada,Pago,Venda,Venda,Venda,Transferência,119.67,119.67,Sim (Entrada Paga)
+2026-09-25 10:16:55,2026-09-25,2026-09,Sex,10,Entrada,Pago,Venda,Venda,Venda,Transferência,84.0,84.0,Sim (Entrada Paga)
+2026-09-25 10:06:30,2026-09-25,2026-09,Sex,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,8.0,8.0,Não
+2026-09-24 17:47:16,2026-09-24,2026-09,Qui,17,Entrada,Pago,Venda,Venda,Venda,Transferência,28.99,28.99,Não
+2026-09-24 16:49:49,2026-09-24,2026-09,Qui,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.0,20.0,Não
+2026-09-24 14:08:04,2026-09-24,2026-09,Qui,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-09-24 14:07:48,2026-09-24,2026-09,Qui,14,Entrada,Pago,Venda,Venda,Venda,Transferência,4.1,4.1,Não
+2026-09-24 12:04:41,2026-09-24,2026-09,Qui,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,36.5,36.5,Não
+2026-09-24 10:19:27,2026-09-24,2026-09,Qui,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,7.0,7.0,Não
+2026-09-24 10:18:53,2026-09-24,2026-09,Qui,10,Entrada,Pago,Venda,Venda,Venda,Transferência,41.96,41.96,Não
+2026-09-23 17:23:42,2026-09-23,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,23.0,23.0,Não
+2026-09-23 17:07:43,2026-09-23,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-09-23 16:59:12,2026-09-23,2026-09,Qua,16,Entrada,Pago,Venda,Venda,Venda,Transferência,30.78,30.78,Não
+2026-09-23 16:14:28,2026-09-23,2026-09,Qua,16,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-09-23 16:03:01,2026-09-23,2026-09,Qua,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.5,4.5,Não
+2026-09-23 16:01:10,2026-09-23,2026-09,Qua,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-09-23 13:53:44,2026-09-23,2026-09,Qua,13,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,24.0,24.0,Não
+2026-09-23 13:53:43,2026-09-23,2026-09,Qua,13,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,24.0,24.0,Não
+2026-09-23 13:52:42,2026-09-23,2026-09,Qua,13,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-09-23 12:05:48,2026-09-23,2026-09,Qua,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.0,20.0,Não
+2026-09-23 10:07:57,2026-09-23,2026-09,Qua,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.5,14.5,Não
+2026-09-23 09:48:16,2026-09-23,2026-09,Qua,9,Entrada,Pago,Venda,Venda,Venda,Transferência,20.0,20.0,Não
+2026-09-23 09:45:52,2026-09-23,2026-09,Qua,9,Entrada,Pago,Venda,Venda,Venda,Transferência,9.7,9.7,Não
+2026-09-23 09:45:08,2026-09-23,2026-09,Qua,9,Entrada,Pago,Venda,Venda,Venda,Transferência,12.69,12.69,Não
+2026-09-23 09:44:34,2026-09-23,2026-09,Qua,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,27.0,27.0,Não
+2026-09-22 17:45:24,2026-09-22,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,14.5,14.5,Não
+2026-09-22 17:34:57,2026-09-22,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,44.7,44.7,Não
+2026-09-22 17:30:45,2026-09-22,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.0,5.0,Não
+2026-09-22 16:26:49,2026-09-22,2026-09,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,19.99,19.99,Não
+2026-09-22 16:12:19,2026-09-22,2026-09,Ter,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.5,5.5,Não
+2026-09-22 16:10:47,2026-09-22,2026-09,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-09-22 13:55:51,2026-09-22,2026-09,Ter,13,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-09-22 12:05:53,2026-09-22,2026-09,Ter,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,10.49,10.49,Não
+2026-09-22 10:00:06,2026-09-22,2026-09,Ter,10,Entrada,Pago,Venda,Venda,Venda,Transferência,19.97,19.97,Não
+2026-09-22 09:31:12,2026-09-22,2026-09,Ter,9,Entrada,Pago,Venda,Venda,Venda,Transferência,72.99,72.99,Sim (Entrada Paga)
+2026-09-22 09:22:17,2026-09-22,2026-09,Ter,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,8.2,8.2,Não
+2026-09-22 09:22:16,2026-09-22,2026-09,Ter,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,8.2,8.2,Não
+2026-09-22 09:20:20,2026-09-22,2026-09,Ter,9,Entrada,Pago,Venda,Venda,Venda,Transferência,11.5,11.5,Não
+2026-09-22 09:19:52,2026-09-22,2026-09,Ter,9,Entrada,Pago,Venda,Venda,Venda,Transferência,8.5,8.5,Não
+2026-09-21 18:05:49,2026-09-21,2026-09,Seg,18,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,3.0,3.0,Não
+2026-09-21 15:05:02,2026-09-21,2026-09,Seg,15,Entrada,Pago,Venda,Venda,Venda,Transferência,12.0,12.0,Não
+2026-09-21 14:27:51,2026-09-21,2026-09,Seg,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.5,6.5,Não
+2026-09-21 12:30:12,2026-09-21,2026-09,Seg,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.1,4.1,Não
+2026-09-21 11:25:17,2026-09-21,2026-09,Seg,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,17.1,17.1,Não
+2026-09-19 15:18:23,2026-09-19,2026-09,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.99,4.99,Não
+2026-09-19 15:17:57,2026-09-19,2026-09,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-09-19 14:29:16,2026-09-19,2026-09,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-09-19 14:09:12,2026-09-19,2026-09,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-09-19 09:57:58,2026-09-19,2026-09,Sáb,9,Saída,Pago,Retirada de caixa,Retirada de caixa,Um durex e 2 sacolas brancas,Dinheiro,18.0,-18.0,Não
+2026-09-19 09:50:05,2026-09-19,2026-09,Sáb,9,Entrada,Pago,Venda,Venda,Venda,Transferência,231.51,231.51,Sim (Entrada Paga)
+2026-09-19 09:45:21,2026-09-19,2026-09,Sáb,9,Entrada,Pago,Venda,Venda,Venda,Transferência,338.0,338.0,Sim (Entrada Paga)
+2026-09-18 17:57:47,2026-09-18,2026-09,Sex,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-09-18 17:57:41,2026-09-18,2026-09,Sex,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,2.5,2.5,Não
+2026-09-18 14:48:32,2026-09-18,2026-09,Sex,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,19.0,19.0,Não
+2026-09-18 14:43:48,2026-09-18,2026-09,Sex,14,Entrada,Pago,Venda,Venda,Venda,Transferência,20.0,20.0,Não
+2026-09-18 14:40:19,2026-09-18,2026-09,Sex,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.99,4.99,Não
+2026-09-18 14:40:19,2026-09-18,2026-09,Sex,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,28.52,28.52,Não
+2026-09-18 14:40:18,2026-09-18,2026-09,Sex,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,4.99,4.99,Não
+2026-09-18 14:39:59,2026-09-18,2026-09,Sex,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,106.49,106.49,Sim (Entrada Paga)
+2026-09-18 14:39:58,2026-09-18,2026-09,Sex,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,106.49,106.49,Sim (Entrada Paga)
+2026-09-18 13:09:13,2026-09-18,2026-09,Sex,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,337.77,337.77,Sim (Entrada Paga)
+2026-09-17 17:49:39,2026-09-17,2026-09,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.0,5.0,Não
+2026-09-17 16:54:15,2026-09-17,2026-09,Qui,16,Entrada,Pago,Venda,Venda,Venda,Transferência,68.98,68.98,Sim (Entrada Paga)
+2026-09-17 15:36:54,2026-09-17,2026-09,Qui,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-09-17 15:02:25,2026-09-17,2026-09,Qui,15,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-09-17 13:52:59,2026-09-17,2026-09,Qui,13,Entrada,Pago,Venda,Venda,Venda,"Outros, Dinheiro",5.0,5.0,Não
+2026-09-17 13:25:07,2026-09-17,2026-09,Qui,13,Entrada,Pago,Venda,Venda,Venda,Transferência,30.0,30.0,Não
+2026-09-17 13:21:42,2026-09-17,2026-09,Qui,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-09-17 11:45:26,2026-09-17,2026-09,Qui,11,Entrada,Pago,Venda,Venda,Venda,Transferência,9.0,9.0,Não
+2026-09-16 17:55:38,2026-09-16,2026-09,Qua,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Almoço,Dinheiro,17.0,-17.0,Não
+2026-09-16 17:26:01,2026-09-16,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,"Cartão de crédito, Crédito do cliente",152.0,152.0,Sim (Entrada Paga)
+2026-09-16 17:26:00,2026-09-16,2026-09,Qua,17,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Cartão de crédito,71.0,71.0,Sim (Entrada Paga)
+2026-09-16 17:23:16,2026-09-16,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,Transferência,100.47,100.47,Sim (Entrada Paga)
+2026-09-16 16:25:43,2026-09-16,2026-09,Qua,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.1,4.1,Não
+2026-09-16 16:24:26,2026-09-16,2026-09,Qua,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-09-16 14:07:27,2026-09-16,2026-09,Qua,14,Entrada,Pago,Venda,Venda,Venda,Transferência,17.99,17.99,Não
+2026-09-16 13:35:44,2026-09-16,2026-09,Qua,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,23.99,23.99,Não
+2026-09-16 13:12:17,2026-09-16,2026-09,Qua,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,25.0,25.0,Não
+2026-09-16 12:47:47,2026-09-16,2026-09,Qua,12,Entrada,Pago,Venda,Venda,Venda,Transferência,20.0,20.0,Não
+2026-09-16 12:46:50,2026-09-16,2026-09,Qua,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,7.5,7.5,Não
+2026-09-16 12:10:10,2026-09-16,2026-09,Qua,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,28.49,28.49,Não
+2026-09-16 11:11:44,2026-09-16,2026-09,Qua,11,Entrada,Pago,Venda,Venda,Venda,"Transferência, Dinheiro",6.0,6.0,Não
+2026-09-15 17:56:34,2026-09-15,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,9.5,9.5,Não
+2026-09-15 17:50:15,2026-09-15,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-09-15 17:40:58,2026-09-15,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-09-15 17:37:33,2026-09-15,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,35.99,35.99,Não
+2026-09-15 17:35:33,2026-09-15,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,31.49,31.49,Não
+2026-09-15 16:32:31,2026-09-15,2026-09,Ter,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,23.0,23.0,Não
+2026-09-15 16:04:54,2026-09-15,2026-09,Ter,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-09-15 14:22:58,2026-09-15,2026-09,Ter,14,Entrada,Pago,Venda,Venda,Venda,Transferência,16.5,16.5,Não
+2026-09-15 13:42:40,2026-09-15,2026-09,Ter,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-09-15 13:13:54,2026-09-15,2026-09,Ter,13,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,60.0,60.0,Sim (Entrada Paga)
+2026-09-15 12:52:46,2026-09-15,2026-09,Ter,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,7.99,7.99,Não
+2026-09-15 11:08:33,2026-09-15,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Transferência,22.0,22.0,Não
+2026-09-15 10:22:05,2026-09-15,2026-09,Ter,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,7.5,7.5,Não
+2026-09-15 10:20:42,2026-09-15,2026-09,Ter,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,17.0,17.0,Não
+2026-09-14 16:52:30,2026-09-14,2026-09,Seg,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.5,1.5,Não
+2026-09-14 15:09:04,2026-09-14,2026-09,Seg,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.0,20.0,Não
+2026-09-14 13:40:23,2026-09-14,2026-09,Seg,13,Entrada,Pago,Venda,Venda,Venda,Transferência,9.0,9.0,Não
+2026-09-12 16:26:54,2026-09-12,2026-09,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.0,5.0,Não
+2026-09-12 15:37:08,2026-09-12,2026-09,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,4.0,4.0,Não
+2026-09-12 15:36:53,2026-09-12,2026-09,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.0,1.0,Não
+2026-09-12 13:52:48,2026-09-12,2026-09,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-09-12 13:39:19,2026-09-12,2026-09,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.0,20.0,Não
+2026-09-12 12:04:59,2026-09-12,2026-09,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-09-12 11:26:53,2026-09-12,2026-09,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.4,16.4,Não
+2026-09-12 09:22:22,2026-09-12,2026-09,Sáb,9,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,35.0,35.0,Não
+2026-09-11 17:58:14,2026-09-11,2026-09,Sex,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-09-11 17:58:06,2026-09-11,2026-09,Sex,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,2.0,2.0,Não
+2026-09-11 14:39:52,2026-09-11,2026-09,Sex,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,67.68,67.68,Sim (Entrada Paga)
+2026-09-10 21:00:00,2026-09-10,2026-09,Qui,21,Saída,Pendente,Operação / Outros (85d01c08),Outro (85d01c08),Charutos,Não informado,375.0,0.0,Não
+2026-09-10 16:34:41,2026-09-10,2026-09,Qui,16,Entrada,Pago,Venda,Venda,Venda,Transferência,4.5,4.5,Não
+2026-09-10 16:03:56,2026-09-10,2026-09,Qui,16,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-09-10 15:52:49,2026-09-10,2026-09,Qui,15,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,24.0,24.0,Não
+2026-09-10 12:32:13,2026-09-10,2026-09,Qui,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,11.99,11.99,Não
+2026-09-10 09:49:06,2026-09-10,2026-09,Qui,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,7.5,7.5,Não
+2026-09-10 09:38:54,2026-09-10,2026-09,Qui,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.5,6.5,Não
+2026-09-09 17:55:38,2026-09-09,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,Carteira eletrônica,6.0,6.0,Não
+2026-09-09 14:54:22,2026-09-09,2026-09,Qua,14,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,16.0,16.0,Não
+2026-09-09 14:18:26,2026-09-09,2026-09,Qua,14,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-09-09 13:03:39,2026-09-09,2026-09,Qua,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,24.99,24.99,Não
+2026-09-09 11:34:09,2026-09-09,2026-09,Qua,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-09-09 11:23:44,2026-09-09,2026-09,Qua,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.1,4.1,Não
+2026-09-09 11:23:44,2026-09-09,2026-09,Qua,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,4.1,4.1,Não
+2026-09-09 11:23:43,2026-09-09,2026-09,Qua,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,7.5,7.5,Não
+2026-09-09 11:23:43,2026-09-09,2026-09,Qua,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,7.5,7.5,Não
+2026-09-09 11:23:42,2026-09-09,2026-09,Qua,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,37.5,37.5,Não
+2026-09-09 11:23:41,2026-09-09,2026-09,Qua,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,37.5,37.5,Não
+2026-09-09 10:55:45,2026-09-09,2026-09,Qua,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.0,5.0,Não
+2026-09-09 10:54:00,2026-09-09,2026-09,Qua,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-09-09 10:53:53,2026-09-09,2026-09,Qua,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,11.1,11.1,Não
+2026-09-09 09:20:45,2026-09-09,2026-09,Qua,9,Saída,Pago,Retirada de caixa,Retirada de caixa,Abrir o caixa com três reais a mais e estou retirando,Dinheiro,3.0,-3.0,Não
+2026-09-08 17:09:30,2026-09-08,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,4.0,4.0,Não
+2026-09-08 17:09:22,2026-09-08,2026-09,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-09-08 16:54:45,2026-09-08,2026-09,Ter,16,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,21.18,21.18,Não
+2026-09-08 16:22:50,2026-09-08,2026-09,Ter,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,32.0,32.0,Não
+2026-09-08 12:34:28,2026-09-08,2026-09,Ter,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-09-08 11:57:20,2026-09-08,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,14.5,14.5,Não
+2026-09-08 10:54:59,2026-09-08,2026-09,Ter,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,20.0,20.0,Não
+2026-09-08 10:39:57,2026-09-08,2026-09,Ter,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,53.0,53.0,Sim (Entrada Paga)
+2026-09-08 10:20:15,2026-09-08,2026-09,Ter,10,Entrada,Pago,Venda,Venda,Venda,Transferência,10.5,10.5,Não
+2026-09-08 09:29:31,2026-09-08,2026-09,Ter,9,Entrada,Pago,Venda,Venda,Venda,Transferência,5.8,5.8,Não
+2026-09-05 14:59:50,2026-09-05,2026-09,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-09-05 14:13:08,2026-09-05,2026-09,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-09-05 14:00:04,2026-09-05,2026-09,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.2,16.2,Não
+2026-09-05 14:00:03,2026-09-05,2026-09,Sáb,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,16.2,16.2,Não
+2026-09-05 12:47:52,2026-09-05,2026-09,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,8.0,8.0,Não
+2026-09-04 18:01:25,2026-09-04,2026-09,Sex,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-09-04 17:57:36,2026-09-04,2026-09,Sex,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Sem descrição,Dinheiro,5.5,-5.5,Não
+2026-09-04 17:43:18,2026-09-04,2026-09,Sex,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.99,2.99,Não
+2026-09-04 16:57:10,2026-09-04,2026-09,Sex,16,Entrada,Pago,Venda,Venda,Venda,Transferência,2.0,2.0,Não
+2026-09-04 13:04:45,2026-09-04,2026-09,Sex,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,15.5,15.5,Não
+2026-09-04 12:07:30,2026-09-04,2026-09,Sex,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.5,14.5,Não
+2026-09-04 11:47:31,2026-09-04,2026-09,Sex,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,29.0,29.0,Não
+2026-09-04 11:35:43,2026-09-04,2026-09,Sex,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.1,4.1,Não
+2026-09-04 11:35:43,2026-09-04,2026-09,Sex,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.0,16.0,Não
+2026-09-04 11:35:43,2026-09-04,2026-09,Sex,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,4.1,4.1,Não
+2026-09-04 11:35:42,2026-09-04,2026-09,Sex,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,16.0,16.0,Não
+2026-09-04 10:45:48,2026-09-04,2026-09,Sex,10,Entrada,Pago,Venda,Venda,Venda,Transferência,24.99,24.99,Não
+2026-09-03 18:11:34,2026-09-03,2026-09,Qui,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-09-03 18:11:02,2026-09-03,2026-09,Qui,18,Saída,Pago,Retirada de caixa,Retirada de caixa,Sem descrição,Dinheiro,18.0,-18.0,Não
+2026-09-03 18:06:55,2026-09-03,2026-09,Qui,18,Entrada,Pago,Venda,Venda,Venda,Transferência,11.5,11.5,Não
+2026-09-03 17:59:15,2026-09-03,2026-09,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-09-03 16:19:45,2026-09-03,2026-09,Qui,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,12.0,12.0,Não
+2026-09-03 16:00:01,2026-09-03,2026-09,Qui,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,10.5,10.5,Não
+2026-09-03 15:45:38,2026-09-03,2026-09,Qui,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.98,3.98,Não
+2026-09-03 12:11:47,2026-09-03,2026-09,Qui,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,15.49,15.49,Não
+2026-09-03 12:05:05,2026-09-03,2026-09,Qui,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,8.0,8.0,Não
+2026-09-03 11:35:00,2026-09-03,2026-09,Qui,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.37,8.37,Não
+2026-09-03 10:33:54,2026-09-03,2026-09,Qui,10,Entrada,Pago,Venda,Venda,Venda,Transferência,52.0,52.0,Sim (Entrada Paga)
+2026-09-02 17:37:06,2026-09-02,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.99,14.99,Não
+2026-09-02 17:25:29,2026-09-02,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-09-02 17:25:20,2026-09-02,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-09-02 17:25:05,2026-09-02,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,14.5,14.5,Não
+2026-09-02 17:24:50,2026-09-02,2026-09,Qua,17,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-09-01 18:00:38,2026-09-01,2026-09,Ter,18,Saída,Pago,Retirada de caixa,Retirada de caixa,Sem descrição,Dinheiro,5.1,-5.1,Não
+2026-09-01 11:10:38,2026-09-01,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,8.0,8.0,Não
+2026-09-01 11:10:37,2026-09-01,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,12.1,12.1,Não
+2026-09-01 11:10:37,2026-09-01,2026-09,Ter,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,8.0,8.0,Não
+2026-09-01 11:10:36,2026-09-01,2026-09,Ter,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,12.1,12.1,Não
+2026-09-01 11:09:32,2026-09-01,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.0,16.0,Não
+2026-09-01 11:09:09,2026-09-01,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.0,16.0,Não
+2026-09-01 11:09:09,2026-09-01,2026-09,Ter,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Cartão de crédito,16.0,16.0,Não
+2026-09-01 11:09:08,2026-09-01,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,19.2,19.2,Não
+2026-09-01 11:09:08,2026-09-01,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,1.0,1.0,Não
+2026-09-01 11:09:08,2026-09-01,2026-09,Ter,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Cartão de crédito,19.2,19.2,Não
+2026-09-01 11:09:07,2026-09-01,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,20.99,20.99,Não
+2026-09-01 11:09:07,2026-09-01,2026-09,Ter,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Cartão de crédito,1.0,1.0,Não
+2026-09-01 11:09:06,2026-09-01,2026-09,Ter,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Cartão de crédito,20.99,20.99,Não
+2026-09-01 11:08:03,2026-09-01,2026-09,Ter,11,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-09-01 10:54:39,2026-09-01,2026-09,Ter,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,200.0,200.0,Sim (Entrada Paga)
+2026-09-01 09:44:27,2026-09-01,2026-09,Ter,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-08-31 18:36:19,2026-08-31,2026-08,Seg,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,15.98,15.98,Não
+2026-08-31 18:02:30,2026-08-31,2026-08,Seg,18,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-08-31 18:01:27,2026-08-31,2026-08,Seg,18,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-08-31 18:00:55,2026-08-31,2026-08,Seg,18,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-08-31 17:53:20,2026-08-31,2026-08,Seg,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,20.0,20.0,Não
+2026-08-31 17:30:08,2026-08-31,2026-08,Seg,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-08-31 17:23:37,2026-08-31,2026-08,Seg,17,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-08-31 15:39:43,2026-08-31,2026-08,Seg,15,Entrada,Pago,Venda,Venda,Venda,Transferência,8.5,8.5,Não
+2026-08-31 15:33:18,2026-08-31,2026-08,Seg,15,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Diferença compra atacadao,Não informado,12.0,12.0,Não
+2026-08-31 15:32:38,2026-08-31,2026-08,Seg,15,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,81.5,-81.5,Não
+2026-08-31 15:29:39,2026-08-31,2026-08,Seg,15,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,153.0,-153.0,Não
+2026-08-31 15:27:47,2026-08-31,2026-08,Seg,15,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Dinheiro,490.24,-490.24,Sim (Saída Paga)
+2026-08-31 15:21:43,2026-08-31,2026-08,Seg,15,Entrada,Pago,Venda,Venda,Venda,Transferência,16.99,16.99,Não
+2026-08-31 15:21:15,2026-08-31,2026-08,Seg,15,Entrada,Pago,Venda,Venda,Venda,Transferência,66.0,66.0,Sim (Entrada Paga)
+2026-08-31 13:59:07,2026-08-31,2026-08,Seg,13,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-08-31 12:44:59,2026-08-31,2026-08,Seg,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,26.0,26.0,Não
+2026-08-31 12:44:09,2026-08-31,2026-08,Seg,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-31 10:14:10,2026-08-31,2026-08,Seg,10,Entrada,Pago,Venda,Venda,Venda,Transferência,50.98,50.98,Não
+2026-08-31 10:12:26,2026-08-31,2026-08,Seg,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-08-29 15:36:43,2026-08-29,2026-08,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,7.99,7.99,Não
+2026-08-29 14:49:46,2026-08-29,2026-08,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Transferência,12.99,12.99,Não
+2026-08-29 14:20:54,2026-08-29,2026-08,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-08-29 14:03:01,2026-08-29,2026-08,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-29 10:27:37,2026-08-29,2026-08,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,12.0,12.0,Não
+2026-08-29 10:26:29,2026-08-29,2026-08,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,120.0,120.0,Sim (Entrada Paga)
+2026-08-28 17:22:06,2026-08-28,2026-08,Sex,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,22.99,22.99,Não
+2026-08-28 17:12:12,2026-08-28,2026-08,Sex,17,Entrada,Pago,Venda,Venda,Venda,Transferência,10.5,10.5,Não
+2026-08-28 16:37:30,2026-08-28,2026-08,Sex,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,18.5,18.5,Não
+2026-08-28 15:52:01,2026-08-28,2026-08,Sex,15,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.1,4.1,Não
+2026-08-28 15:50:06,2026-08-28,2026-08,Sex,15,Entrada,Pago,Venda,Venda,Venda,Transferência,6.0,6.0,Não
+2026-08-28 14:59:28,2026-08-28,2026-08,Sex,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.0,13.0,Não
+2026-08-28 14:58:37,2026-08-28,2026-08,Sex,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,27.0,27.0,Não
+2026-08-28 10:20:31,2026-08-28,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Transferência,17.0,17.0,Não
+2026-08-27 17:53:38,2026-08-27,2026-08,Qui,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Lanche,Dinheiro,8.0,-8.0,Não
+2026-08-27 17:49:17,2026-08-27,2026-08,Qui,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-08-27 17:39:00,2026-08-27,2026-08,Qui,17,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,2.5,2.5,Não
+2026-08-27 17:38:31,2026-08-27,2026-08,Qui,17,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,67.0,67.0,Sim (Entrada Paga)
+2026-08-27 15:18:41,2026-08-27,2026-08,Qui,15,Entrada,Pago,Venda,Venda,Venda,Transferência,178.98,178.98,Sim (Entrada Paga)
+2026-08-27 11:06:40,2026-08-27,2026-08,Qui,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.0,13.0,Não
+2026-08-27 10:40:33,2026-08-27,2026-08,Qui,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-08-27 09:27:24,2026-08-27,2026-08,Qui,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.1,4.1,Não
+2026-08-27 09:27:23,2026-08-27,2026-08,Qui,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,4.1,4.1,Não
+2026-08-27 09:25:04,2026-08-27,2026-08,Qui,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,9.74,9.74,Não
+2026-08-26 18:03:49,2026-08-26,2026-08,Qua,18,Saída,Pago,Retirada de caixa,Retirada de caixa,Almoço,Dinheiro,19.0,-19.0,Não
+2026-08-26 17:27:46,2026-08-26,2026-08,Qua,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,7.5,7.5,Não
+2026-08-26 16:56:42,2026-08-26,2026-08,Qua,16,Entrada,Pago,Venda,Venda,Venda,Transferência,11.24,11.24,Não
+2026-08-26 16:32:26,2026-08-26,2026-08,Qua,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-26 16:23:40,2026-08-26,2026-08,Qua,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.48,14.48,Não
+2026-08-26 15:35:52,2026-08-26,2026-08,Qua,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,6.52,6.52,Não
+2026-08-26 14:19:58,2026-08-26,2026-08,Qua,14,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-08-26 13:44:19,2026-08-26,2026-08,Qua,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,26.0,26.0,Não
+2026-08-26 12:26:43,2026-08-26,2026-08,Qua,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,5.0,5.0,Não
+2026-08-26 11:26:55,2026-08-26,2026-08,Qua,11,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-08-26 10:55:26,2026-08-26,2026-08,Qua,10,Entrada,Pago,Venda,Venda,Venda,"Transferência, Dinheiro",16.0,16.0,Não
+2026-08-26 10:51:36,2026-08-26,2026-08,Qua,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,51.49,51.49,Sim (Entrada Paga)
+2026-08-26 09:16:05,2026-08-26,2026-08,Qua,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,1.0,1.0,Não
+2026-08-26 09:15:26,2026-08-26,2026-08,Qua,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.0,5.0,Não
+2026-08-26 09:15:01,2026-08-26,2026-08,Qua,9,Entrada,Pago,Venda,Venda,Venda,Transferência,8.5,8.5,Não
+2026-08-26 09:14:45,2026-08-26,2026-08,Qua,9,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-08-25 17:48:34,2026-08-25,2026-08,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-25 17:44:41,2026-08-25,2026-08,Ter,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,2.0,2.0,Não
+2026-08-25 09:29:18,2026-08-25,2026-08,Ter,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,20.0,20.0,Não
+2026-08-24 18:11:16,2026-08-24,2026-08,Seg,18,Saída,Pago,Retirada de caixa,Retirada de caixa,Sacolas,Dinheiro,12.0,-12.0,Não
+2026-08-24 18:10:56,2026-08-24,2026-08,Seg,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-08-24 17:00:27,2026-08-24,2026-08,Seg,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,19.99,19.99,Não
+2026-08-24 17:00:11,2026-08-24,2026-08,Seg,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,4.0,4.0,Não
+2026-08-24 15:31:37,2026-08-24,2026-08,Seg,15,Entrada,Pago,Venda,Venda,Venda,Transferência,24.0,24.0,Não
+2026-08-24 14:11:33,2026-08-24,2026-08,Seg,14,Entrada,Pendente,Venda,Venda,Venda,"Crédito do cliente, Dinheiro",8.0,0.0,Não
+2026-08-24 14:09:53,2026-08-24,2026-08,Seg,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.3,16.3,Não
+2026-08-24 12:35:48,2026-08-24,2026-08,Seg,12,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,27.46,27.46,Não
+2026-08-24 11:22:14,2026-08-24,2026-08,Seg,11,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,485.0,-485.0,Sim (Saída Paga)
+2026-08-24 11:11:21,2026-08-24,2026-08,Seg,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,45.69,45.69,Não
+2026-08-24 09:35:40,2026-08-24,2026-08,Seg,9,Entrada,Pago,Venda,Venda,Venda,Transferência,103.09,103.09,Sim (Entrada Paga)
+2026-08-22 16:31:33,2026-08-22,2026-08,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-08-22 16:31:12,2026-08-22,2026-08,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-08-22 16:31:05,2026-08-22,2026-08,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Transferência,2.0,2.0,Não
+2026-08-22 15:59:47,2026-08-22,2026-08,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Transferência,26.0,26.0,Não
+2026-08-22 15:59:34,2026-08-22,2026-08,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,4.5,4.5,Não
+2026-08-22 15:00:59,2026-08-22,2026-08,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Transferência,30.97,30.97,Não
+2026-08-22 14:37:22,2026-08-22,2026-08,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Transferência,1.5,1.5,Não
+2026-08-22 13:51:43,2026-08-22,2026-08,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-08-22 10:33:55,2026-08-22,2026-08,Sáb,10,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,10.79,0.0,Não
+2026-08-22 10:33:15,2026-08-22,2026-08,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,5.0,5.0,Não
+2026-08-22 10:33:06,2026-08-22,2026-08,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,24.0,24.0,Não
+2026-08-22 10:31:11,2026-08-22,2026-08,Sáb,10,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,60.96,0.0,Não
+2026-08-21 15:56:56,2026-08-21,2026-08,Sex,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.99,5.99,Não
+2026-08-21 15:56:15,2026-08-21,2026-08,Sex,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,41.98,41.98,Não
+2026-08-21 13:18:50,2026-08-21,2026-08,Sex,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,24.0,24.0,Não
+2026-08-21 13:17:33,2026-08-21,2026-08,Sex,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-08-21 11:58:07,2026-08-21,2026-08,Sex,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.0,14.0,Não
+2026-08-21 10:42:31,2026-08-21,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Transferência,57.96,57.96,Sim (Entrada Paga)
+2026-08-21 09:14:15,2026-08-21,2026-08,Sex,9,Entrada,Pago,Venda,Venda,Venda,Transferência,14.99,14.99,Não
+2026-08-20 17:14:50,2026-08-20,2026-08,Qui,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.99,13.99,Não
+2026-08-20 15:52:43,2026-08-20,2026-08,Qui,15,Entrada,Pago,Venda,Venda,Venda,Transferência,24.99,24.99,Não
+2026-08-20 15:43:53,2026-08-20,2026-08,Qui,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-20 15:13:20,2026-08-20,2026-08,Qui,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,23.0,23.0,Não
+2026-08-20 15:09:03,2026-08-20,2026-08,Qui,15,Entrada,Pago,Venda,Venda,Venda,Transferência,3.0,3.0,Não
+2026-08-20 10:40:43,2026-08-20,2026-08,Qui,10,Entrada,Pago,Venda,Venda,Venda,Transferência,23.0,23.0,Não
+2026-08-20 10:39:59,2026-08-20,2026-08,Qui,10,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-08-19 17:54:26,2026-08-19,2026-08,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,10.0,10.0,Não
+2026-08-19 13:31:39,2026-08-19,2026-08,Qua,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,15.0,15.0,Não
+2026-08-19 13:31:23,2026-08-19,2026-08,Qua,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-08-19 12:19:37,2026-08-19,2026-08,Qua,12,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-08-19 12:19:01,2026-08-19,2026-08,Qua,12,Entrada,Pago,Venda,Venda,Venda,Transferência,24.87,24.87,Não
+2026-08-19 12:03:11,2026-08-19,2026-08,Qua,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,13.0,13.0,Não
+2026-08-19 11:43:59,2026-08-19,2026-08,Qua,11,Entrada,Pago,Venda,Venda,Venda,Transferência,20.0,20.0,Não
+2026-08-19 11:00:59,2026-08-19,2026-08,Qua,11,Entrada,Pago,Venda,Venda,Venda,Transferência,13.0,13.0,Não
+2026-08-19 10:17:50,2026-08-19,2026-08,Qua,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,19.98,19.98,Não
+2026-08-19 09:40:26,2026-08-19,2026-08,Qua,9,Entrada,Pago,Venda,Venda,Venda,Transferência,26.0,26.0,Não
+2026-08-18 17:56:01,2026-08-18,2026-08,Ter,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Saco de papel,Dinheiro,7.0,-7.0,Não
+2026-08-18 17:25:01,2026-08-18,2026-08,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,18.0,18.0,Não
+2026-08-18 16:46:05,2026-08-18,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,30.0,30.0,Não
+2026-08-18 16:45:29,2026-08-18,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,5.0,5.0,Não
+2026-08-18 11:17:30,2026-08-18,2026-08,Ter,11,Entrada,Pago,Venda,Venda,Venda,Transferência,6.5,6.5,Não
+2026-08-18 10:54:10,2026-08-18,2026-08,Ter,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.4,16.4,Não
+2026-08-18 10:54:09,2026-08-18,2026-08,Ter,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,16.4,16.4,Não
+2026-08-18 10:46:24,2026-08-18,2026-08,Ter,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,8.2,8.2,Não
+2026-08-18 10:46:24,2026-08-18,2026-08,Ter,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,8.2,8.2,Não
+2026-08-18 10:00:26,2026-08-18,2026-08,Ter,10,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-08-18 09:34:11,2026-08-18,2026-08,Ter,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.0,16.0,Não
+2026-08-18 09:34:11,2026-08-18,2026-08,Ter,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,15.56,15.56,Não
+2026-08-18 09:30:13,2026-08-18,2026-08,Ter,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,12.0,12.0,Não
+2026-08-18 09:30:12,2026-08-18,2026-08,Ter,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,24.1,24.1,Não
+2026-08-18 09:30:12,2026-08-18,2026-08,Ter,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,12.0,12.0,Não
+2026-08-18 09:30:11,2026-08-18,2026-08,Ter,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,1.0,1.0,Não
+2026-08-18 09:30:11,2026-08-18,2026-08,Ter,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,24.1,24.1,Não
+2026-08-18 09:30:10,2026-08-18,2026-08,Ter,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,1.0,1.0,Não
+2026-08-18 09:29:50,2026-08-18,2026-08,Ter,9,Entrada,Pago,Venda,Venda,Venda,Transferência,4.1,4.1,Não
+2026-08-18 09:25:36,2026-08-18,2026-08,Ter,9,Entrada,Pago,Venda,Venda,Venda,"Transferência, Crédito do cliente",603.55,603.55,Sim (Entrada Paga)
+2026-08-18 09:25:36,2026-08-18,2026-08,Ter,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,0.44,0.44,Não
+2026-08-18 09:25:35,2026-08-18,2026-08,Ter,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,189.56,189.56,Sim (Entrada Paga)
+2026-08-18 09:24:36,2026-08-18,2026-08,Ter,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,60.0,60.0,Sim (Entrada Paga)
+2026-08-18 09:24:35,2026-08-18,2026-08,Ter,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,60.0,60.0,Sim (Entrada Paga)
+2026-08-17 17:06:26,2026-08-17,2026-08,Seg,17,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-08-17 16:37:48,2026-08-17,2026-08,Seg,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-08-17 16:35:32,2026-08-17,2026-08,Seg,16,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,4.1,0.0,Não
+2026-08-17 16:34:25,2026-08-17,2026-08,Seg,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,21.5,21.5,Não
+2026-08-17 16:33:20,2026-08-17,2026-08,Seg,16,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,8.0,0.0,Não
+2026-08-17 16:32:59,2026-08-17,2026-08,Seg,16,Entrada,Pago,Venda,Venda,Venda,Transferência,11.0,11.0,Não
+2026-08-17 15:22:19,2026-08-17,2026-08,Seg,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,24.98,24.98,Não
+2026-08-17 14:49:28,2026-08-17,2026-08,Seg,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-08-17 14:48:48,2026-08-17,2026-08,Seg,14,Entrada,Pago,Venda,Venda,Venda,Transferência,2.0,2.0,Não
+2026-08-17 12:15:42,2026-08-17,2026-08,Seg,12,Entrada,Pago,Venda,Venda,Venda,Transferência,63.51,63.51,Sim (Entrada Paga)
+2026-08-17 12:07:48,2026-08-17,2026-08,Seg,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-08-17 10:16:35,2026-08-17,2026-08,Seg,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,0.0,0.0,Não
+2026-08-17 10:14:38,2026-08-17,2026-08,Seg,10,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,106.49,106.49,Sim (Entrada Paga)
+2026-08-17 10:13:10,2026-08-17,2026-08,Seg,10,Entrada,Pago,Venda,Venda,Venda,Transferência,28.98,28.98,Não
+2026-08-15 16:14:43,2026-08-15,2026-08,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.0,20.0,Não
+2026-08-15 16:01:55,2026-08-15,2026-08,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.0,13.0,Não
+2026-08-15 14:17:00,2026-08-15,2026-08,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,4.1,4.1,Não
+2026-08-15 14:10:58,2026-08-15,2026-08,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.99,4.99,Não
+2026-08-15 14:10:57,2026-08-15,2026-08,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,85.0,85.0,Sim (Entrada Paga)
+2026-08-15 14:10:57,2026-08-15,2026-08,Sáb,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Cartão de crédito,4.99,4.99,Não
+2026-08-15 14:10:56,2026-08-15,2026-08,Sáb,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Cartão de crédito,85.0,85.0,Sim (Entrada Paga)
+2026-08-15 14:07:41,2026-08-15,2026-08,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,26.5,26.5,Não
+2026-08-15 13:08:26,2026-08-15,2026-08,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-08-15 13:08:06,2026-08-15,2026-08,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Transferência,24.0,24.0,Não
+2026-08-15 12:10:04,2026-08-15,2026-08,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-08-15 11:42:50,2026-08-15,2026-08,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.0,1.0,Não
+2026-08-15 11:42:09,2026-08-15,2026-08,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-08-14 12:18:34,2026-08-14,2026-08,Sex,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,15.0,15.0,Não
+2026-08-14 11:45:08,2026-08-14,2026-08,Sex,11,Entrada,Pago,Venda,Venda,Venda,Transferência,67.0,67.0,Sim (Entrada Paga)
+2026-08-14 10:09:25,2026-08-14,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,19.99,19.99,Não
+2026-08-13 16:42:22,2026-08-13,2026-08,Qui,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,9.0,9.0,Não
+2026-08-13 16:34:46,2026-08-13,2026-08,Qui,16,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,16.0,16.0,Não
+2026-08-13 16:34:07,2026-08-13,2026-08,Qui,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.0,20.0,Não
+2026-08-13 16:04:30,2026-08-13,2026-08,Qui,16,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,64.0,64.0,Sim (Entrada Paga)
+2026-08-13 16:03:59,2026-08-13,2026-08,Qui,16,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,234.0,-234.0,Não
+2026-08-13 13:55:44,2026-08-13,2026-08,Qui,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,14.5,14.5,Não
+2026-08-13 13:49:55,2026-08-13,2026-08,Qui,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.99,14.99,Não
+2026-08-13 13:47:03,2026-08-13,2026-08,Qui,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,10.0,10.0,Não
+2026-08-13 13:46:39,2026-08-13,2026-08,Qui,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.4,16.4,Não
+2026-08-13 13:32:03,2026-08-13,2026-08,Qui,13,Entrada,Pago,Venda,Venda,Venda,Transferência,40.0,40.0,Não
+2026-08-13 11:59:58,2026-08-13,2026-08,Qui,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-08-13 09:38:10,2026-08-13,2026-08,Qui,9,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,64.0,0.0,Não
+2026-08-12 17:58:08,2026-08-12,2026-08,Qua,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.5,8.5,Não
+2026-08-12 16:30:55,2026-08-12,2026-08,Qua,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.1,4.1,Não
+2026-08-12 15:02:04,2026-08-12,2026-08,Qua,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,208.93,208.93,Sim (Entrada Paga)
+2026-08-12 13:47:04,2026-08-12,2026-08,Qua,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-08-12 13:45:12,2026-08-12,2026-08,Qua,13,Entrada,Pago,Venda,Venda,Venda,Transferência,13.5,13.5,Não
+2026-08-12 12:20:45,2026-08-12,2026-08,Qua,12,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,12.3,12.3,Não
+2026-08-12 12:20:45,2026-08-12,2026-08,Qua,12,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,12.3,12.3,Não
+2026-08-12 10:54:54,2026-08-12,2026-08,Qua,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,12.99,12.99,Não
+2026-08-12 10:52:40,2026-08-12,2026-08,Qua,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,52.99,52.99,Sim (Entrada Paga)
+2026-08-11 18:19:16,2026-08-11,2026-08,Ter,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,29.99,29.99,Não
+2026-08-11 18:17:17,2026-08-11,2026-08,Ter,18,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-08-11 17:46:59,2026-08-11,2026-08,Ter,17,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,32.0,32.0,Não
+2026-08-11 17:46:41,2026-08-11,2026-08,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.5,2.5,Não
+2026-08-11 16:32:27,2026-08-11,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,113.88,113.88,Sim (Entrada Paga)
+2026-08-11 16:28:15,2026-08-11,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-11 16:27:07,2026-08-11,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,29.99,29.99,Não
+2026-08-11 16:15:46,2026-08-11,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,15.49,15.49,Não
+2026-08-11 16:15:11,2026-08-11,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-08-11 16:12:33,2026-08-11,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,1.0,1.0,Não
+2026-08-11 16:11:45,2026-08-11,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,26.0,26.0,Não
+2026-08-11 16:11:12,2026-08-11,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,116.5,116.5,Sim (Entrada Paga)
+2026-08-11 16:01:49,2026-08-11,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,113.88,113.88,Sim (Entrada Paga)
+2026-08-11 15:52:45,2026-08-11,2026-08,Ter,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-11 15:41:54,2026-08-11,2026-08,Ter,15,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,48.6,-48.6,Não
+2026-08-11 15:33:27,2026-08-11,2026-08,Ter,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,29.0,29.0,Não
+2026-08-11 15:32:13,2026-08-11,2026-08,Ter,15,Entrada,Pago,Venda,Venda,Venda,Transferência,91.99,91.99,Sim (Entrada Paga)
+2026-08-11 14:02:44,2026-08-11,2026-08,Ter,14,Entrada,Pago,Venda,Venda,Venda,"Carteira eletrônica, Transferência",56.9,56.9,Sim (Entrada Paga)
+2026-08-11 13:43:59,2026-08-11,2026-08,Ter,13,Entrada,Pago,Venda,Venda,Venda,Transferência,51.0,51.0,Não
+2026-08-11 13:10:48,2026-08-11,2026-08,Ter,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-08-11 13:10:32,2026-08-11,2026-08,Ter,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,13.0,13.0,Não
+2026-08-11 13:03:02,2026-08-11,2026-08,Ter,13,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,417.9,-417.9,Não
+2026-08-11 13:00:28,2026-08-11,2026-08,Ter,13,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,138.56,-138.56,Não
+2026-08-10 22:21:49,2026-08-10,2026-08,Seg,22,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Dinheiro,72.0,-72.0,Não
+2026-08-10 22:15:39,2026-08-10,2026-08,Seg,22,Saída,Pago,Retirada de caixa,Retirada de caixa,Sem descrição,Dinheiro,7.0,-7.0,Não
+2026-08-10 22:15:30,2026-08-10,2026-08,Seg,22,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-10 17:16:07,2026-08-10,2026-08,Seg,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,19.09,19.09,Não
+2026-08-10 17:14:07,2026-08-10,2026-08,Seg,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,8.0,8.0,Não
+2026-08-10 15:33:43,2026-08-10,2026-08,Seg,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,35.48,35.48,Não
+2026-08-10 15:17:46,2026-08-10,2026-08,Seg,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-10 12:48:01,2026-08-10,2026-08,Seg,12,Entrada,Pago,Venda,Venda,Venda,Transferência,12.0,12.0,Não
+2026-08-10 12:35:02,2026-08-10,2026-08,Seg,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-08-10 12:34:51,2026-08-10,2026-08,Seg,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,19.0,19.0,Não
+2026-08-10 11:06:21,2026-08-10,2026-08,Seg,11,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),GASOLINA,Não informado,94.78,-94.78,Não
+2026-08-10 11:05:47,2026-08-10,2026-08,Seg,11,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),IPTU JUL AGO - PAI,Não informado,160.0,-160.0,Não
+2026-08-10 10:40:51,2026-08-10,2026-08,Seg,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-08-10 10:39:41,2026-08-10,2026-08,Seg,10,Entrada,Pago,Venda,Venda,Venda,Transferência,48.0,48.0,Não
+2026-08-10 00:00:00,2026-08-10,2026-08,Seg,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Copos e Compra SJorge (21.07) - pai,Não informado,323.61,-323.61,Não
+2026-08-08 16:33:45,2026-08-08,2026-08,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,12.0,12.0,Não
+2026-08-08 15:21:42,2026-08-08,2026-08,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.5,10.5,Não
+2026-08-08 15:21:21,2026-08-08,2026-08,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-08 11:37:47,2026-08-08,2026-08,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Transferência,6.99,6.99,Não
+2026-08-08 09:13:10,2026-08-08,2026-08,Sáb,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,11.98,11.98,Não
+2026-08-07 17:53:57,2026-08-07,2026-08,Sex,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,19.99,19.99,Não
+2026-08-07 17:34:32,2026-08-07,2026-08,Sex,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-08-07 17:34:20,2026-08-07,2026-08,Sex,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.5,2.5,Não
+2026-08-07 15:53:01,2026-08-07,2026-08,Sex,15,Entrada,Pago,Venda,Venda,Venda,Transferência,82.04,82.04,Sim (Entrada Paga)
+2026-08-07 12:42:01,2026-08-07,2026-08,Sex,12,Entrada,Pago,Venda,Venda,Venda,Transferência,17.49,17.49,Não
+2026-08-07 12:26:21,2026-08-07,2026-08,Sex,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,4.0,4.0,Não
+2026-08-07 11:14:54,2026-08-07,2026-08,Sex,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,11.0,11.0,Não
+2026-08-07 11:14:53,2026-08-07,2026-08,Sex,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,11.0,11.0,Não
+2026-08-07 10:42:48,2026-08-07,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,14.99,14.99,Não
+2026-08-07 10:42:47,2026-08-07,2026-08,Sex,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,14.99,14.99,Não
+2026-08-07 10:41:18,2026-08-07,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,24.49,24.49,Não
+2026-08-07 10:41:18,2026-08-07,2026-08,Sex,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,24.49,24.49,Não
+2026-08-07 10:29:09,2026-08-07,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,40.0,40.0,Não
+2026-08-07 10:29:08,2026-08-07,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,8.2,8.2,Não
+2026-08-07 10:29:08,2026-08-07,2026-08,Sex,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,40.0,40.0,Não
+2026-08-07 10:29:07,2026-08-07,2026-08,Sex,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,8.2,8.2,Não
+2026-08-07 10:28:41,2026-08-07,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Transferência,5.5,5.5,Não
+2026-08-07 10:28:14,2026-08-07,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,160.0,160.0,Sim (Entrada Paga)
+2026-08-07 10:28:13,2026-08-07,2026-08,Sex,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,160.0,160.0,Sim (Entrada Paga)
+2026-08-07 10:27:28,2026-08-07,2026-08,Sex,10,Entrada,Pago,Venda,Venda,Venda,Transferência,12.3,12.3,Não
+2026-08-06 16:58:30,2026-08-06,2026-08,Qui,16,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,20.0,20.0,Não
+2026-08-06 16:40:10,2026-08-06,2026-08,Qui,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,0.0,0.0,Não
+2026-08-06 15:26:52,2026-08-06,2026-08,Qui,15,Entrada,Pago,Venda,Venda,Venda,Transferência,5.99,5.99,Não
+2026-08-06 15:23:23,2026-08-06,2026-08,Qui,15,Entrada,Pago,Venda,Venda,Venda,Transferência,41.0,41.0,Não
+2026-08-06 12:13:22,2026-08-06,2026-08,Qui,12,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,24.0,0.0,Não
+2026-08-06 12:01:52,2026-08-06,2026-08,Qui,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.99,14.99,Não
+2026-08-06 12:00:04,2026-08-06,2026-08,Qui,12,Entrada,Pago,Venda,Venda,Venda,Transferência,19.0,19.0,Não
+2026-08-06 11:24:26,2026-08-06,2026-08,Qui,11,Saída,Pago,Compra / Insumos,Compra,"Pagamento semanal (3x)
+R$1588,42",Dinheiro,1588.92,-1588.92,Sim (Saída Paga)
+2026-08-06 11:22:32,2026-08-06,2026-08,Qui,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,21.99,21.99,Não
+2026-08-05 17:38:14,2026-08-05,2026-08,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,21.5,21.5,Não
+2026-08-05 17:30:33,2026-08-05,2026-08,Qua,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Sacola branca,Dinheiro,14.0,-14.0,Não
+2026-08-05 17:30:22,2026-08-05,2026-08,Qua,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Pamela,Dinheiro,5.0,-5.0,Não
+2026-08-05 11:16:32,2026-08-05,2026-08,Qua,11,Entrada,Pago,Venda,Venda,Venda,Transferência,26.0,26.0,Não
+2026-08-05 10:51:19,2026-08-05,2026-08,Qua,10,Entrada,Pago,Venda,Venda,Venda,Transferência,84.43,84.43,Sim (Entrada Paga)
+2026-08-05 09:46:38,2026-08-05,2026-08,Qua,9,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-08-04 17:58:33,2026-08-04,2026-08,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-08-04 16:09:39,2026-08-04,2026-08,Ter,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.5,4.5,Não
+2026-08-04 14:17:16,2026-08-04,2026-08,Ter,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-08-04 09:27:57,2026-08-04,2026-08,Ter,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,15.0,15.0,Não
+2026-08-03 17:41:04,2026-08-03,2026-08,Seg,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.0,5.0,Não
+2026-08-03 16:58:43,2026-08-03,2026-08,Seg,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-08-03 13:41:58,2026-08-03,2026-08,Seg,13,Entrada,Pago,Venda,Venda,Venda,Transferência,27.98,27.98,Não
+2026-08-03 13:10:28,2026-08-03,2026-08,Seg,13,Saída,Pago,Retirada de caixa,Retirada de caixa,Sem descrição,Dinheiro,2.0,-2.0,Não
+2026-08-03 12:29:44,2026-08-03,2026-08,Seg,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.99,3.99,Não
+2026-08-03 11:44:32,2026-08-03,2026-08,Seg,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-08-03 11:44:10,2026-08-03,2026-08,Seg,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,19.99,19.99,Não
+2026-08-03 11:19:46,2026-08-03,2026-08,Seg,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,8.28,8.28,Não
+2026-08-03 10:37:20,2026-08-03,2026-08,Seg,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,17.0,17.0,Não
+2026-08-03 10:09:15,2026-08-03,2026-08,Seg,10,Entrada,Pago,Venda,Venda,Venda,Transferência,13.99,13.99,Não
+2026-08-03 09:06:40,2026-08-03,2026-08,Seg,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,13.0,13.0,Não
+2026-08-01 16:13:14,2026-08-01,2026-08,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-08-01 14:46:35,2026-08-01,2026-08,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Transferência,24.0,24.0,Não
+2026-08-01 13:59:35,2026-08-01,2026-08,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Transferência,32.0,32.0,Não
+2026-08-01 11:25:44,2026-08-01,2026-08,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,18.0,18.0,Não
+2026-08-01 11:23:37,2026-08-01,2026-08,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Transferência,26.2,26.2,Não
+2026-08-01 11:14:51,2026-08-01,2026-08,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.98,3.98,Não
+2026-08-01 11:12:58,2026-08-01,2026-08,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,18.0,18.0,Não
+2026-08-01 10:34:28,2026-08-01,2026-08,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,33.99,33.99,Não
+2026-08-01 09:57:52,2026-08-01,2026-08,Sáb,9,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,3.0,-3.0,Não
+2026-08-01 09:57:35,2026-08-01,2026-08,Sáb,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,11.0,11.0,Não
+2026-08-01 09:56:27,2026-08-01,2026-08,Sáb,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,20.5,20.5,Não
+2026-07-31 18:05:41,2026-07-31,2026-07,Sex,18,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,5.0,5.0,Não
+2026-07-31 18:04:15,2026-07-31,2026-07,Sex,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-07-31 18:02:15,2026-07-31,2026-07,Sex,18,Saída,Pago,Retirada de caixa,Retirada de caixa,Registros do dia 30/07,Dinheiro,42.0,-42.0,Não
+2026-07-31 17:35:30,2026-07-31,2026-07,Sex,17,Entrada,Pago,Venda,Venda,Venda,"Cartão de débito, Dinheiro",9.5,9.5,Não
+2026-07-31 17:31:32,2026-07-31,2026-07,Sex,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,7.5,7.5,Não
+2026-07-31 17:31:03,2026-07-31,2026-07,Sex,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,6.5,6.5,Não
+2026-07-31 17:18:20,2026-07-31,2026-07,Sex,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-07-31 17:15:34,2026-07-31,2026-07,Sex,17,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-07-31 16:35:42,2026-07-31,2026-07,Sex,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,17.99,17.99,Não
+2026-07-31 15:15:27,2026-07-31,2026-07,Sex,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,41.48,41.48,Não
+2026-07-31 14:29:47,2026-07-31,2026-07,Sex,14,Entrada,Pago,Venda,Venda,Venda,Transferência,15.0,15.0,Não
+2026-07-31 13:57:35,2026-07-31,2026-07,Sex,13,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,28.5,28.5,Não
+2026-07-31 13:24:13,2026-07-31,2026-07,Sex,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,7.5,7.5,Não
+2026-07-31 13:13:54,2026-07-31,2026-07,Sex,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-07-31 12:53:52,2026-07-31,2026-07,Sex,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,35.98,35.98,Não
+2026-07-31 12:51:50,2026-07-31,2026-07,Sex,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,78.5,78.5,Sim (Entrada Paga)
+2026-07-31 11:17:33,2026-07-31,2026-07,Sex,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-07-31 09:57:29,2026-07-31,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.0,20.0,Não
+2026-07-31 09:28:14,2026-07-31,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-07-31 09:25:44,2026-07-31,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-07-31 09:24:46,2026-07-31,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,15.0,15.0,Não
+2026-07-31 09:22:24,2026-07-31,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-07-31 09:21:56,2026-07-31,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,33.99,33.99,Não
+2026-07-29 17:22:29,2026-07-29,2026-07,Qua,17,Entrada,Pago,Venda,Venda,Venda,Transferência,8.5,8.5,Não
+2026-07-29 15:33:45,2026-07-29,2026-07,Qua,15,Entrada,Pago,Venda,Venda,Venda,Transferência,24.0,24.0,Não
+2026-07-29 12:02:29,2026-07-29,2026-07,Qua,12,Entrada,Pago,Venda,Venda,Venda,"Transferência, Dinheiro",5.0,5.0,Não
+2026-07-29 09:54:12,2026-07-29,2026-07,Qua,9,Entrada,Pago,Venda,Venda,Venda,Transferência,15.0,15.0,Não
+2026-07-29 09:53:31,2026-07-29,2026-07,Qua,9,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,11.0,11.0,Não
+2026-07-28 15:37:52,2026-07-28,2026-07,Ter,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,100.0,100.0,Sim (Entrada Paga)
+2026-07-28 15:32:23,2026-07-28,2026-07,Ter,15,Entrada,Pago,Venda,Venda,Venda,Transferência,21.18,21.18,Não
+2026-07-28 15:31:30,2026-07-28,2026-07,Ter,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,21.18,21.18,Não
+2026-07-28 12:57:48,2026-07-28,2026-07,Ter,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.99,5.99,Não
+2026-07-28 11:15:21,2026-07-28,2026-07,Ter,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,21.0,21.0,Não
+2026-07-28 10:34:49,2026-07-28,2026-07,Ter,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,17.99,17.99,Não
+2026-07-28 10:25:10,2026-07-28,2026-07,Ter,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,6.0,6.0,Não
+2026-07-28 10:24:03,2026-07-28,2026-07,Ter,10,Entrada,Pago,Venda,Venda,Venda,Transferência,7.5,7.5,Não
+2026-07-27 18:22:42,2026-07-27,2026-07,Seg,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,13.0,13.0,Não
+2026-07-27 18:18:17,2026-07-27,2026-07,Seg,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-07-27 18:11:37,2026-07-27,2026-07,Seg,18,Entrada,Pago,Venda,Venda,Venda,Transferência,26.0,26.0,Não
+2026-07-27 17:52:02,2026-07-27,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-07-27 17:23:47,2026-07-27,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Transferência,42.0,42.0,Não
+2026-07-27 17:23:15,2026-07-27,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Transferência,61.99,61.99,Sim (Entrada Paga)
+2026-07-27 17:22:19,2026-07-27,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,"Transferência, Dinheiro",10.0,10.0,Não
+2026-07-27 17:01:41,2026-07-27,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,2.0,2.0,Não
+2026-07-27 14:15:46,2026-07-27,2026-07,Seg,14,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-07-27 12:23:31,2026-07-27,2026-07,Seg,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,1.5,1.5,Não
+2026-07-27 12:10:13,2026-07-27,2026-07,Seg,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,14.0,14.0,Não
+2026-07-27 11:27:43,2026-07-27,2026-07,Seg,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,6.0,6.0,Não
+2026-07-25 16:31:06,2026-07-25,2026-07,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-07-25 14:23:37,2026-07-25,2026-07,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-07-25 14:15:26,2026-07-25,2026-07,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-07-25 13:45:56,2026-07-25,2026-07,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Transferência,6.5,6.5,Não
+2026-07-25 13:37:36,2026-07-25,2026-07,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,13.0,13.0,Não
+2026-07-25 13:17:02,2026-07-25,2026-07,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Transferência,18.13,18.13,Não
+2026-07-25 12:27:39,2026-07-25,2026-07,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Transferência,3.0,3.0,Não
+2026-07-25 12:12:43,2026-07-25,2026-07,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-07-25 11:53:14,2026-07-25,2026-07,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Transferência,48.0,48.0,Não
+2026-07-25 10:49:53,2026-07-25,2026-07,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,68.0,68.0,Sim (Entrada Paga)
+2026-07-24 17:10:45,2026-07-24,2026-07,Sex,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,12.5,12.5,Não
+2026-07-24 17:09:44,2026-07-24,2026-07,Sex,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.0,13.0,Não
+2026-07-24 16:02:44,2026-07-24,2026-07,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,12.5,12.5,Não
+2026-07-24 16:02:43,2026-07-24,2026-07,Sex,16,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,12.5,12.5,Não
+2026-07-24 16:02:42,2026-07-24,2026-07,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,105.0,105.0,Sim (Entrada Paga)
+2026-07-24 16:02:41,2026-07-24,2026-07,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.1,4.1,Não
+2026-07-24 16:02:41,2026-07-24,2026-07,Sex,16,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,105.0,105.0,Sim (Entrada Paga)
+2026-07-24 16:02:40,2026-07-24,2026-07,Sex,16,Entrada,Pago,Ajuste / Outros (85c4bf61),Outro (85c4bf61),Abono al saldo del cliente,Transferência,0.9,0.9,Não
+2026-07-24 16:02:40,2026-07-24,2026-07,Sex,16,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,4.1,4.1,Não
+2026-07-24 15:56:26,2026-07-24,2026-07,Sex,15,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,11.0,0.0,Não
+2026-07-24 15:56:11,2026-07-24,2026-07,Sex,15,Entrada,Pago,Venda,Venda,Venda,Transferência,62.5,62.5,Sim (Entrada Paga)
+2026-07-24 15:05:41,2026-07-24,2026-07,Sex,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,24.0,24.0,Não
+2026-07-24 14:07:08,2026-07-24,2026-07,Sex,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,31.99,31.99,Não
+2026-07-24 11:44:40,2026-07-24,2026-07,Sex,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,8.0,8.0,Não
+2026-07-24 11:07:55,2026-07-24,2026-07,Sex,11,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,20.99,20.99,Não
+2026-07-24 09:46:20,2026-07-24,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.5,1.5,Não
+2026-07-23 17:45:49,2026-07-23,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.99,6.99,Não
+2026-07-23 17:42:35,2026-07-23,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.5,5.5,Não
+2026-07-23 17:27:17,2026-07-23,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-07-23 17:27:09,2026-07-23,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,17.99,17.99,Não
+2026-07-23 17:10:56,2026-07-23,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-07-23 15:54:11,2026-07-23,2026-07,Qui,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,39.99,39.99,Não
+2026-07-23 15:03:55,2026-07-23,2026-07,Qui,15,Saída,Pago,Retirada de caixa,Retirada de caixa,Sem descrição,Dinheiro,17.0,-17.0,Não
+2026-07-23 14:56:11,2026-07-23,2026-07,Qui,14,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,30.0,30.0,Não
+2026-07-23 14:55:38,2026-07-23,2026-07,Qui,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,21.0,21.0,Não
+2026-07-23 10:07:17,2026-07-23,2026-07,Qui,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-07-22 17:49:42,2026-07-22,2026-07,Qua,17,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-07-22 17:42:16,2026-07-22,2026-07,Qua,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-07-22 15:51:39,2026-07-22,2026-07,Qua,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,23.99,23.99,Não
+2026-07-22 12:33:37,2026-07-22,2026-07,Qua,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,82.0,82.0,Sim (Entrada Paga)
+2026-07-22 09:53:35,2026-07-22,2026-07,Qua,9,Entrada,Pago,Venda,Venda,Venda,Carteira eletrônica,3.0,3.0,Não
+2026-07-22 09:51:04,2026-07-22,2026-07,Qua,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,44.97,44.97,Não
+2026-07-22 09:51:04,2026-07-22,2026-07,Qua,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,0.1,0.1,Não
+2026-07-22 09:51:03,2026-07-22,2026-07,Qua,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,44.97,44.97,Não
+2026-07-22 09:50:28,2026-07-22,2026-07,Qua,9,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,10.0,0.0,Não
+2026-07-22 09:39:51,2026-07-22,2026-07,Qua,9,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,9.0,0.0,Não
+2026-07-22 09:38:18,2026-07-22,2026-07,Qua,9,Entrada,Pago,Venda,Venda,Venda,"Transferência, Crédito do cliente",1.5,1.5,Não
+2026-07-22 09:38:17,2026-07-22,2026-07,Qua,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Outros,0.5,0.5,Não
+2026-07-22 09:33:56,2026-07-22,2026-07,Qua,9,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,141.1,0.0,Não
+2026-07-21 17:49:07,2026-07-21,2026-07,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,35.98,35.98,Não
+2026-07-21 17:12:00,2026-07-21,2026-07,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,11.0,11.0,Não
+2026-07-21 16:40:43,2026-07-21,2026-07,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,20.0,20.0,Não
+2026-07-21 16:34:41,2026-07-21,2026-07,Ter,16,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,0.0,-0.0,Não
+2026-07-21 16:28:54,2026-07-21,2026-07,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,37.95,37.95,Não
+2026-07-21 16:00:51,2026-07-21,2026-07,Ter,16,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,0.0,-0.0,Não
+2026-07-21 14:30:33,2026-07-21,2026-07,Ter,14,Entrada,Pago,Venda,Venda,Venda,Transferência,180.9,180.9,Sim (Entrada Paga)
+2026-07-21 14:08:41,2026-07-21,2026-07,Ter,14,Entrada,Pago,Venda,Venda,Venda,Transferência,46.84,46.84,Não
+2026-07-21 13:00:51,2026-07-21,2026-07,Ter,13,Entrada,Pago,Venda,Venda,Venda,Transferência,30.98,30.98,Não
+2026-07-21 10:58:21,2026-07-21,2026-07,Ter,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-07-20 17:43:22,2026-07-20,2026-07,Seg,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Caridade,Dinheiro,1.0,-1.0,Não
+2026-07-20 17:25:56,2026-07-20,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.0,13.0,Não
+2026-07-20 17:13:42,2026-07-20,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,43.19,43.19,Não
+2026-07-20 16:41:32,2026-07-20,2026-07,Seg,16,Entrada,Pago,Venda,Venda,Venda,Transferência,17.99,17.99,Não
+2026-07-20 15:31:57,2026-07-20,2026-07,Seg,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,0.0,0.0,Não
+2026-07-20 15:03:36,2026-07-20,2026-07,Seg,15,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,0.0,-0.0,Não
+2026-07-20 12:47:13,2026-07-20,2026-07,Seg,12,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,27.4,27.4,Não
+2026-07-20 12:05:22,2026-07-20,2026-07,Seg,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-07-20 00:00:00,2026-07-20,2026-07,Seg,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Charutos,Não informado,230.0,-230.0,Não
+2026-07-18 16:24:00,2026-07-18,2026-07,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-07-18 13:51:56,2026-07-18,2026-07,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Transferência,5.0,5.0,Não
+2026-07-18 13:28:15,2026-07-18,2026-07,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Transferência,27.98,27.98,Não
+2026-07-18 11:55:39,2026-07-18,2026-07,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,20.5,20.5,Não
+2026-07-18 11:18:27,2026-07-18,2026-07,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,5.99,5.99,Não
+2026-07-18 11:12:52,2026-07-18,2026-07,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Transferência,28.0,28.0,Não
+2026-07-18 10:57:58,2026-07-18,2026-07,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,27.0,27.0,Não
+2026-07-17 15:22:14,2026-07-17,2026-07,Sex,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,1.35,1.35,Não
+2026-07-17 14:46:31,2026-07-17,2026-07,Sex,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,19.29,19.29,Não
+2026-07-17 14:46:30,2026-07-17,2026-07,Sex,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,19.29,19.29,Não
+2026-07-17 14:43:14,2026-07-17,2026-07,Sex,14,Entrada,Pago,Venda,Venda,Venda,Transferência,16.4,16.4,Não
+2026-07-17 14:42:46,2026-07-17,2026-07,Sex,14,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,4.99,0.0,Não
+2026-07-17 14:41:50,2026-07-17,2026-07,Sex,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.7,13.7,Não
+2026-07-17 14:40:55,2026-07-17,2026-07,Sex,14,Entrada,Pago,Venda,Venda,Venda,Transferência,16.5,16.5,Não
+2026-07-17 14:40:10,2026-07-17,2026-07,Sex,14,Entrada,Pago,Venda,Venda,Venda,Transferência,18.0,18.0,Não
+2026-07-17 14:39:52,2026-07-17,2026-07,Sex,14,Entrada,Pago,Venda,Venda,Venda,Transferência,22.5,22.5,Não
+2026-07-17 11:58:04,2026-07-17,2026-07,Sex,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.7,2.7,Não
+2026-07-16 17:12:35,2026-07-16,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,11.02,11.02,Não
+2026-07-16 17:11:07,2026-07-16,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,17.01,17.01,Não
+2026-07-16 14:21:22,2026-07-16,2026-07,Qui,14,Entrada,Pago,Venda,Venda,Venda,Transferência,66.74,66.74,Sim (Entrada Paga)
+2026-07-16 12:09:54,2026-07-16,2026-07,Qui,12,Entrada,Pago,Venda,Venda,Venda,"Cartão de débito, Dinheiro",18.03,18.03,Não
+2026-07-16 11:49:31,2026-07-16,2026-07,Qui,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,13.57,13.57,Não
+2026-07-16 09:10:35,2026-07-16,2026-07,Qui,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,26.0,26.0,Não
+2026-07-16 08:58:44,2026-07-16,2026-07,Qui,8,Entrada,Pago,Venda,Venda,Venda,Transferência,987.01,987.01,Sim (Entrada Paga)
+2026-07-15 15:20:55,2026-07-15,2026-07,Qua,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,14.97,14.97,Não
+2026-07-15 13:04:06,2026-07-15,2026-07,Qua,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-07-14 17:32:38,2026-07-14,2026-07,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,7.2,7.2,Não
+2026-07-14 17:07:17,2026-07-14,2026-07,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,7.2,7.2,Não
+2026-07-14 14:34:48,2026-07-14,2026-07,Ter,14,Entrada,Pago,Venda,Venda,Venda,Transferência,14.8,14.8,Não
+2026-07-14 14:31:21,2026-07-14,2026-07,Ter,14,Entrada,Pago,Venda,Venda,Venda,Transferência,19.38,19.38,Não
+2026-07-14 13:31:29,2026-07-14,2026-07,Ter,13,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,519.81,519.81,Sim (Entrada Paga)
+2026-07-14 13:29:40,2026-07-14,2026-07,Ter,13,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Depósito dinheiro,Não informado,856.0,856.0,Sim (Entrada Paga)
+2026-07-14 13:11:47,2026-07-14,2026-07,Ter,13,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,716.29,716.29,Sim (Entrada Paga)
+2026-07-14 13:11:06,2026-07-14,2026-07,Ter,13,Entrada,Pago,Retirada de caixa,Retirada de caixa,Ajuste,Dinheiro,144.0,144.0,Sim (Entrada Paga)
+2026-07-14 13:06:29,2026-07-14,2026-07,Ter,13,Saída,Pago,Retirada de caixa,Retirada de caixa,Depósito em conta,Dinheiro,1000.0,-1000.0,Sim (Saída Paga)
+2026-07-14 13:04:38,2026-07-14,2026-07,Ter,13,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Dinheiro,144.0,-144.0,Não
+2026-07-14 12:49:31,2026-07-14,2026-07,Ter,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.33,6.33,Não
+2026-07-14 12:46:38,2026-07-14,2026-07,Ter,12,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,48.5,0.0,Não
+2026-07-14 10:50:21,2026-07-14,2026-07,Ter,10,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,894.06,-894.06,Sim (Saída Paga)
+2026-07-14 10:42:37,2026-07-14,2026-07,Ter,10,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,414.89,-414.89,Não
+2026-07-14 10:36:43,2026-07-14,2026-07,Ter,10,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,16.5,-16.5,Não
+2026-07-14 10:34:35,2026-07-14,2026-07,Ter,10,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Ação de 1 ano,Não informado,87.4,-87.4,Não
+2026-07-14 09:37:00,2026-07-14,2026-07,Ter,9,Entrada,Pago,Venda,Venda,Venda,Transferência,5.0,5.0,Não
+2026-07-14 09:33:02,2026-07-14,2026-07,Ter,9,Entrada,Pago,Venda,Venda,Venda,Transferência,23.13,23.13,Não
+2026-07-13 18:07:31,2026-07-13,2026-07,Seg,18,Entrada,Pago,Venda,Venda,Venda,Transferência,2.5,2.5,Não
+2026-07-13 18:06:25,2026-07-13,2026-07,Seg,18,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,1.99,0.0,Não
+2026-07-13 18:05:23,2026-07-13,2026-07,Seg,18,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,13.0,13.0,Não
+2026-07-13 18:03:15,2026-07-13,2026-07,Seg,18,Entrada,Pago,Venda,Venda,Venda,Transferência,15.0,15.0,Não
+2026-07-13 17:51:42,2026-07-13,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-07-13 17:23:18,2026-07-13,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Transferência,11.98,11.98,Não
+2026-07-13 16:16:26,2026-07-13,2026-07,Seg,16,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,118.0,-118.0,Não
+2026-07-13 16:13:54,2026-07-13,2026-07,Seg,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,17.99,17.99,Não
+2026-07-13 15:45:43,2026-07-13,2026-07,Seg,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.0,5.0,Não
+2026-07-13 15:19:23,2026-07-13,2026-07,Seg,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,55.0,55.0,Sim (Entrada Paga)
+2026-07-13 14:57:46,2026-07-13,2026-07,Seg,14,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-07-13 13:56:10,2026-07-13,2026-07,Seg,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-07-13 00:00:00,2026-07-13,2026-07,Seg,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Charutos,Não informado,427.0,-427.0,Sim (Saída Paga)
+2026-07-11 16:19:10,2026-07-11,2026-07,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.99,3.99,Não
+2026-07-11 15:26:18,2026-07-11,2026-07,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Transferência,13.5,13.5,Não
+2026-07-11 12:28:00,2026-07-11,2026-07,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-07-11 12:27:40,2026-07-11,2026-07,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,23.0,23.0,Não
+2026-07-11 11:16:32,2026-07-11,2026-07,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,24.5,24.5,Não
+2026-07-11 09:49:16,2026-07-11,2026-07,Sáb,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,23.99,23.99,Não
+2026-07-10 16:31:18,2026-07-10,2026-07,Sex,16,Entrada,Pago,Venda,Venda,Venda,Transferência,32.49,32.49,Não
+2026-07-10 16:26:58,2026-07-10,2026-07,Sex,16,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,174.17,-174.17,Não
+2026-07-10 16:18:09,2026-07-10,2026-07,Sex,16,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,94.95,-94.95,Não
+2026-07-10 12:14:02,2026-07-10,2026-07,Sex,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,4.5,4.5,Não
+2026-07-10 11:00:48,2026-07-10,2026-07,Sex,11,Entrada,Pago,Venda,Venda,Venda,Transferência,17.99,17.99,Não
+2026-07-10 10:46:40,2026-07-10,2026-07,Sex,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-07-10 10:31:15,2026-07-10,2026-07,Sex,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,110.0,110.0,Sim (Entrada Paga)
+2026-07-10 10:31:14,2026-07-10,2026-07,Sex,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,110.0,110.0,Sim (Entrada Paga)
+2026-07-09 17:34:39,2026-07-09,2026-07,Qui,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Indi,Dinheiro,5.0,-5.0,Não
+2026-07-09 17:21:29,2026-07-09,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,0.0,0.0,Não
+2026-07-09 17:18:53,2026-07-09,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.99,4.99,Não
+2026-07-09 17:18:52,2026-07-09,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,15.0,15.0,Não
+2026-07-09 17:18:52,2026-07-09,2026-07,Qui,17,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,4.99,4.99,Não
+2026-07-09 17:18:52,2026-07-09,2026-07,Qui,17,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,15.0,15.0,Não
+2026-07-09 17:03:09,2026-07-09,2026-07,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-07-09 16:01:38,2026-07-09,2026-07,Qui,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.0,13.0,Não
+2026-07-09 12:49:13,2026-07-09,2026-07,Qui,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,8.0,8.0,Não
+2026-07-09 12:16:40,2026-07-09,2026-07,Qui,12,Entrada,Pago,Venda,Venda,Venda,Transferência,7.99,7.99,Não
+2026-07-09 12:06:19,2026-07-09,2026-07,Qui,12,Entrada,Pago,Venda,Venda,Venda,Transferência,44.5,44.5,Não
+2026-07-09 11:56:08,2026-07-09,2026-07,Qui,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,9.0,9.0,Não
+2026-07-09 11:27:47,2026-07-09,2026-07,Qui,11,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-07-09 10:56:19,2026-07-09,2026-07,Qui,10,Entrada,Pago,Venda,Venda,Venda,Transferência,109.3,109.3,Sim (Entrada Paga)
+2026-07-09 10:44:02,2026-07-09,2026-07,Qui,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,24.0,24.0,Não
+2026-07-09 10:42:35,2026-07-09,2026-07,Qui,10,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,228.96,-228.96,Não
+2026-07-09 10:40:23,2026-07-09,2026-07,Qui,10,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,93.4,-93.4,Não
+2026-07-08 18:00:09,2026-07-08,2026-07,Qua,18,Saída,Pago,Retirada de caixa,Retirada de caixa,Almoço,Dinheiro,17.0,-17.0,Não
+2026-07-08 17:59:58,2026-07-08,2026-07,Qua,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Carregador,Dinheiro,15.0,-15.0,Não
+2026-07-08 17:57:39,2026-07-08,2026-07,Qua,17,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-07-08 17:52:12,2026-07-08,2026-07,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,9.0,9.0,Não
+2026-07-08 16:02:37,2026-07-08,2026-07,Qua,16,Entrada,Pago,Venda,Venda,Venda,Transferência,32.0,32.0,Não
+2026-07-08 16:01:30,2026-07-08,2026-07,Qua,16,Entrada,Pago,Venda,Venda,Venda,Transferência,26.5,26.5,Não
+2026-07-08 14:51:16,2026-07-08,2026-07,Qua,14,Entrada,Pago,Venda,Venda,Venda,Transferência,49.49,49.49,Não
+2026-07-08 14:19:08,2026-07-08,2026-07,Qua,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,29.0,29.0,Não
+2026-07-08 13:15:20,2026-07-08,2026-07,Qua,13,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,16.0,16.0,Não
+2026-07-08 13:09:12,2026-07-08,2026-07,Qua,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-07-08 13:08:04,2026-07-08,2026-07,Qua,13,Entrada,Pago,Venda,Venda,Venda,Transferência,14.99,14.99,Não
+2026-07-08 09:44:17,2026-07-08,2026-07,Qua,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,23.0,23.0,Não
+2026-07-08 00:00:00,2026-07-08,2026-07,Qua,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Indi,Não informado,13.89,-13.89,Não
+2026-07-07 18:20:13,2026-07-07,2026-07,Ter,18,Entrada,Pago,Venda,Venda,Venda,Transferência,48.89,48.89,Não
+2026-07-07 18:17:07,2026-07-07,2026-07,Ter,18,Entrada,Pago,Venda,Venda,Venda,Transferência,9.99,9.99,Não
+2026-07-07 17:21:35,2026-07-07,2026-07,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,26.99,26.99,Não
+2026-07-07 17:19:18,2026-07-07,2026-07,Ter,17,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,6.0,-6.0,Não
+2026-07-07 17:14:56,2026-07-07,2026-07,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-07-07 17:13:41,2026-07-07,2026-07,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-07-07 17:07:04,2026-07-07,2026-07,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,30.0,30.0,Não
+2026-07-07 16:58:45,2026-07-07,2026-07,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,6.0,6.0,Não
+2026-07-07 16:57:33,2026-07-07,2026-07,Ter,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,14.0,14.0,Não
+2026-07-07 16:40:24,2026-07-07,2026-07,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,577.69,577.69,Sim (Entrada Paga)
+2026-07-07 16:30:18,2026-07-07,2026-07,Ter,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.5,1.5,Não
+2026-07-07 16:05:12,2026-07-07,2026-07,Ter,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,2.0,2.0,Não
+2026-07-07 16:02:40,2026-07-07,2026-07,Ter,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,43.99,43.99,Não
+2026-07-07 16:01:51,2026-07-07,2026-07,Ter,16,Entrada,Pago,Venda,Venda,Venda,Transferência,6.0,6.0,Não
+2026-07-07 15:41:54,2026-07-07,2026-07,Ter,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-07-07 15:12:15,2026-07-07,2026-07,Ter,15,Entrada,Pago,Venda,Venda,Venda,Transferência,2.0,2.0,Não
+2026-07-07 15:10:08,2026-07-07,2026-07,Ter,15,Entrada,Pago,Venda,Venda,Venda,"Carteira eletrônica, Transferência",44.49,44.49,Não
+2026-07-07 15:05:50,2026-07-07,2026-07,Ter,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,11.49,11.49,Não
+2026-07-07 14:38:21,2026-07-07,2026-07,Ter,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,9.0,9.0,Não
+2026-07-07 14:22:31,2026-07-07,2026-07,Ter,14,Entrada,Pago,Venda,Venda,Venda,Transferência,12.0,12.0,Não
+2026-07-07 14:19:10,2026-07-07,2026-07,Ter,14,Entrada,Pago,Venda,Venda,Venda,Carteira eletrônica,8.0,8.0,Não
+2026-07-07 14:18:25,2026-07-07,2026-07,Ter,14,Entrada,Pago,Venda,Venda,Venda,Transferência,475.15,475.15,Sim (Entrada Paga)
+2026-07-07 12:17:29,2026-07-07,2026-07,Ter,12,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.1,4.1,Não
+2026-07-07 12:17:29,2026-07-07,2026-07,Ter,12,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,4.1,4.1,Não
+2026-07-07 11:59:29,2026-07-07,2026-07,Ter,11,Entrada,Pago,Venda,Venda,Venda,Transferência,82.49,82.49,Sim (Entrada Paga)
+2026-07-07 10:20:44,2026-07-07,2026-07,Ter,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,6.0,6.0,Não
+2026-07-07 10:05:24,2026-07-07,2026-07,Ter,10,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,291.1,-291.1,Não
+2026-07-07 00:00:00,2026-07-07,2026-07,Ter,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Bia Pagodin Bolsa,Não informado,8.0,-8.0,Não
+2026-07-06 18:41:18,2026-07-06,2026-07,Seg,18,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-07-06 17:48:01,2026-07-06,2026-07,Seg,17,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Indi,Não informado,8.99,-8.99,Não
+2026-07-06 17:39:23,2026-07-06,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,7.0,7.0,Não
+2026-07-06 17:35:59,2026-07-06,2026-07,Seg,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,86.5,86.5,Sim (Entrada Paga)
+2026-07-06 16:18:20,2026-07-06,2026-07,Seg,16,Entrada,Pago,Venda,Venda,Venda,Transferência,10.5,10.5,Não
+2026-07-06 15:06:21,2026-07-06,2026-07,Seg,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.5,4.5,Não
+2026-07-06 15:00:31,2026-07-06,2026-07,Seg,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.99,5.99,Não
+2026-07-06 14:59:28,2026-07-06,2026-07,Seg,14,Entrada,Pago,Venda,Venda,Venda,Transferência,26.6,26.6,Não
+2026-07-06 14:50:41,2026-07-06,2026-07,Seg,14,Entrada,Pago,Venda,Venda,Venda,Transferência,9.99,9.99,Não
+2026-07-06 14:46:44,2026-07-06,2026-07,Seg,14,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-07-06 14:44:16,2026-07-06,2026-07,Seg,14,Entrada,Pago,Venda,Venda,Venda,Transferência,12.0,12.0,Não
+2026-07-06 14:37:32,2026-07-06,2026-07,Seg,14,Entrada,Pago,Venda,Venda,Venda,Transferência,70.46,70.46,Sim (Entrada Paga)
+2026-07-06 13:39:45,2026-07-06,2026-07,Seg,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-07-06 13:28:14,2026-07-06,2026-07,Seg,13,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Pão,Não informado,8.13,-8.13,Não
+2026-07-06 13:25:10,2026-07-06,2026-07,Seg,13,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-07-06 13:22:08,2026-07-06,2026-07,Seg,13,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.4,16.4,Não
+2026-07-06 13:22:07,2026-07-06,2026-07,Seg,13,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,16.4,16.4,Não
+2026-07-06 13:02:20,2026-07-06,2026-07,Seg,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,18.5,18.5,Não
+2026-07-06 13:01:20,2026-07-06,2026-07,Seg,13,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-07-06 13:00:58,2026-07-06,2026-07,Seg,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,45.49,45.49,Não
+2026-07-06 12:58:18,2026-07-06,2026-07,Seg,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,23.0,23.0,Não
+2026-07-06 12:57:23,2026-07-06,2026-07,Seg,12,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,33.5,33.5,Não
+2026-07-06 12:55:09,2026-07-06,2026-07,Seg,12,Saída,Pago,Retirada de caixa,Retirada de caixa,Pamela,Dinheiro,10.0,-10.0,Não
+2026-07-04 16:26:26,2026-07-04,2026-07,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Transferência,4.5,4.5,Não
+2026-07-04 14:43:45,2026-07-04,2026-07,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.5,2.5,Não
+2026-07-04 13:03:55,2026-07-04,2026-07,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,24.54,24.54,Não
+2026-07-04 12:23:27,2026-07-04,2026-07,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,12.0,12.0,Não
+2026-07-04 10:11:06,2026-07-04,2026-07,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,16.5,16.5,Não
+2026-07-04 10:05:02,2026-07-04,2026-07,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-07-04 09:14:55,2026-07-04,2026-07,Sáb,9,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.99,14.99,Não
+2026-07-03 17:23:00,2026-07-03,2026-07,Sex,17,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,8.0,8.0,Não
+2026-07-03 12:37:03,2026-07-03,2026-07,Sex,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-07-03 10:49:26,2026-07-03,2026-07,Sex,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.52,3.52,Não
+2026-07-03 10:12:40,2026-07-03,2026-07,Sex,10,Entrada,Pago,Venda,Venda,Venda,Transferência,12.0,12.0,Não
+2026-07-03 10:02:38,2026-07-03,2026-07,Sex,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,5.0,5.0,Não
+2026-07-03 10:02:38,2026-07-03,2026-07,Sex,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,13.48,13.48,Não
+2026-07-03 10:02:38,2026-07-03,2026-07,Sex,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,5.0,5.0,Não
+2026-07-03 10:02:37,2026-07-03,2026-07,Sex,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,13.48,13.48,Não
+2026-07-03 09:41:59,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,12.3,12.3,Não
+2026-07-03 09:41:59,2026-07-03,2026-07,Sex,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,12.3,12.3,Não
+2026-07-03 09:39:07,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-07-03 09:38:05,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Transferência,9.98,9.98,Não
+2026-07-03 09:37:48,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Transferência,12.3,12.3,Não
+2026-07-03 09:35:58,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Transferência,4.7,4.7,Não
+2026-07-03 09:35:45,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Transferência,7.5,7.5,Não
+2026-07-03 09:33:53,2026-07-03,2026-07,Sex,9,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,8.2,0.0,Não
+2026-07-03 09:33:31,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,16.5,16.5,Não
+2026-07-03 09:32:47,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,20.6,20.6,Não
+2026-07-03 09:32:47,2026-07-03,2026-07,Sex,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Cartão de crédito,20.6,20.6,Não
+2026-07-03 09:30:42,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Transferência,12.3,12.3,Não
+2026-07-03 09:29:57,2026-07-03,2026-07,Sex,9,Entrada,Pago,Venda,Venda,Venda,Transferência,24.5,24.5,Não
+2026-07-02 16:59:15,2026-07-02,2026-07,Qui,16,Entrada,Pago,Venda,Venda,Venda,Transferência,5.0,5.0,Não
+2026-07-02 16:57:50,2026-07-02,2026-07,Qui,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,44.99,44.99,Não
+2026-07-02 16:57:50,2026-07-02,2026-07,Qui,16,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,44.99,44.99,Não
+2026-07-02 15:32:47,2026-07-02,2026-07,Qui,15,Entrada,Pago,Venda,Venda,Venda,Transferência,13.99,13.99,Não
+2026-07-02 14:49:01,2026-07-02,2026-07,Qui,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,70.5,70.5,Sim (Entrada Paga)
+2026-07-02 14:49:00,2026-07-02,2026-07,Qui,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,75.29,75.29,Sim (Entrada Paga)
+2026-07-02 14:49:00,2026-07-02,2026-07,Qui,14,Entrada,Pago,Ajuste / Outros (85c4bf61),Outro (85c4bf61),Abono al saldo del cliente,Transferência,0.01,0.01,Não
+2026-07-02 14:49:00,2026-07-02,2026-07,Qui,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,70.5,70.5,Sim (Entrada Paga)
+2026-07-02 14:49:00,2026-07-02,2026-07,Qui,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,75.29,75.29,Sim (Entrada Paga)
+2026-07-02 14:26:22,2026-07-02,2026-07,Qui,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,8.0,8.0,Não
+2026-07-02 12:58:12,2026-07-02,2026-07,Qui,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-07-02 11:04:36,2026-07-02,2026-07,Qui,11,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),PL - Damião,Não informado,133.04,-133.04,Não
+2026-07-02 11:03:44,2026-07-02,2026-07,Qui,11,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),PL - Rosângela,Não informado,133.04,-133.04,Não
+2026-07-02 11:03:07,2026-07-02,2026-07,Qui,11,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),PL - Pamela,Não informado,133.04,-133.04,Não
+2026-07-02 10:56:31,2026-07-02,2026-07,Qui,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.99,4.99,Não
+2026-07-02 10:56:31,2026-07-02,2026-07,Qui,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,121.49,121.49,Sim (Entrada Paga)
+2026-07-02 10:56:31,2026-07-02,2026-07,Qui,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Outros,7.0,7.0,Não
+2026-07-02 10:56:31,2026-07-02,2026-07,Qui,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Outros,4.99,4.99,Não
+2026-07-02 10:56:30,2026-07-02,2026-07,Qui,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Outros,121.49,121.49,Sim (Entrada Paga)
+2026-07-02 10:27:58,2026-07-02,2026-07,Qui,10,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Salário Pamela (desconto divida),Não informado,771.5,-771.5,Sim (Saída Paga)
+2026-07-02 10:27:45,2026-07-02,2026-07,Qui,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,10.0,10.0,Não
+2026-07-02 10:27:44,2026-07-02,2026-07,Qui,10,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,18.5,18.5,Não
+2026-07-02 10:27:44,2026-07-02,2026-07,Qui,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,10.0,10.0,Não
+2026-07-02 10:27:44,2026-07-02,2026-07,Qui,10,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,18.5,18.5,Não
+2026-07-02 10:23:12,2026-07-02,2026-07,Qui,10,Saída,Pago,Retirada de caixa,Retirada de caixa,Pão e cerveja ogum,Dinheiro,5.0,-5.0,Não
+2026-07-01 17:36:06,2026-07-01,2026-07,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,2.0,2.0,Não
+2026-07-01 17:35:53,2026-07-01,2026-07,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.2,14.2,Não
+2026-07-01 15:01:54,2026-07-01,2026-07,Qua,15,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-07-01 12:23:35,2026-07-01,2026-07,Qua,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,14.0,14.0,Não
+2026-07-01 12:18:01,2026-07-01,2026-07,Qua,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,47.56,47.56,Não
+2026-07-01 10:01:25,2026-07-01,2026-07,Qua,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-06-30 17:50:35,2026-06-30,2026-06,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-06-30 17:42:10,2026-06-30,2026-06,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-06-30 17:41:46,2026-06-30,2026-06,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,90.69,90.69,Sim (Entrada Paga)
+2026-06-30 17:33:49,2026-06-30,2026-06,Ter,17,Entrada,Pago,Venda,Venda,Venda,"Transferência, Crédito do cliente",348.74,348.74,Sim (Entrada Paga)
+2026-06-30 17:33:48,2026-06-30,2026-06,Ter,17,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,19.2,19.2,Não
+2026-06-30 17:33:48,2026-06-30,2026-06,Ter,17,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,150.74,150.74,Sim (Entrada Paga)
+2026-06-30 17:33:48,2026-06-30,2026-06,Ter,17,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,19.2,19.2,Não
+2026-06-30 16:39:32,2026-06-30,2026-06,Ter,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,35.99,35.99,Não
+2026-06-30 12:44:40,2026-06-30,2026-06,Ter,12,Entrada,Pago,Venda,Venda,Venda,Transferência,13.9,13.9,Não
+2026-06-30 11:23:45,2026-06-30,2026-06,Ter,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,5.99,5.99,Não
+2026-06-30 10:53:43,2026-06-30,2026-06,Ter,10,Entrada,Pago,Venda,Venda,Venda,Transferência,24.0,24.0,Não
+2026-06-30 10:46:30,2026-06-30,2026-06,Ter,10,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,67.0,0.0,Não
+2026-06-30 10:32:11,2026-06-30,2026-06,Ter,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-06-30 10:31:50,2026-06-30,2026-06,Ter,10,Entrada,Pago,Venda,Venda,Venda,Transferência,8.99,8.99,Não
+2026-06-30 10:24:31,2026-06-30,2026-06,Ter,10,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,35.0,-35.0,Não
+2026-06-30 10:16:24,2026-06-30,2026-06,Ter,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,11.0,11.0,Não
+2026-06-27 16:33:56,2026-06-27,2026-06,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Transferência,5.0,5.0,Não
+2026-06-27 16:22:16,2026-06-27,2026-06,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-06-27 15:43:04,2026-06-27,2026-06,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Transferência,67.0,67.0,Sim (Entrada Paga)
+2026-06-27 15:32:53,2026-06-27,2026-06,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-06-27 11:36:32,2026-06-27,2026-06,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,22.0,22.0,Não
+2026-06-27 10:53:47,2026-06-27,2026-06,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Transferência,9.99,9.99,Não
+2026-06-27 09:46:38,2026-06-27,2026-06,Sáb,9,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,161.51,-161.51,Não
+2026-06-26 17:54:32,2026-06-26,2026-06,Sex,17,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-06-26 15:38:44,2026-06-26,2026-06,Sex,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-06-26 15:16:13,2026-06-26,2026-06,Sex,15,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,14.97,0.0,Não
+2026-06-26 14:25:45,2026-06-26,2026-06,Sex,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.99,4.99,Não
+2026-06-26 14:25:45,2026-06-26,2026-06,Sex,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,4.99,4.99,Não
+2026-06-26 14:25:30,2026-06-26,2026-06,Sex,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,11.0,11.0,Não
+2026-06-26 14:25:30,2026-06-26,2026-06,Sex,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,11.0,11.0,Não
+2026-06-26 14:12:34,2026-06-26,2026-06,Sex,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,9.99,9.99,Não
+2026-06-26 13:37:08,2026-06-26,2026-06,Sex,13,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-06-26 11:15:29,2026-06-26,2026-06,Sex,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-06-26 10:58:27,2026-06-26,2026-06,Sex,10,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,16.49,16.49,Não
+2026-06-26 10:08:31,2026-06-26,2026-06,Sex,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,13.0,13.0,Não
+2026-06-25 17:48:10,2026-06-25,2026-06,Qui,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-06-25 16:00:28,2026-06-25,2026-06,Qui,16,Entrada,Pago,Venda,Venda,Venda,Transferência,21.0,21.0,Não
+2026-06-25 14:16:08,2026-06-25,2026-06,Qui,14,Entrada,Pago,Venda,Venda,Venda,Transferência,13.99,13.99,Não
+2026-06-25 10:00:51,2026-06-25,2026-06,Qui,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.98,3.98,Não
+2026-06-25 09:24:25,2026-06-25,2026-06,Qui,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,4.99,4.99,Não
+2026-06-25 09:24:25,2026-06-25,2026-06,Qui,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,4.99,4.99,Não
+2026-06-25 09:18:16,2026-06-25,2026-06,Qui,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,2.8,2.8,Não
+2026-06-25 09:18:16,2026-06-25,2026-06,Qui,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,2.8,2.8,Não
+2026-06-25 09:18:15,2026-06-25,2026-06,Qui,9,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,52.99,52.99,Sim (Entrada Paga)
+2026-06-25 09:18:15,2026-06-25,2026-06,Qui,9,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,52.99,52.99,Sim (Entrada Paga)
+2026-06-24 14:52:27,2026-06-24,2026-06,Qua,14,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,1.5,1.5,Não
+2026-06-24 12:33:31,2026-06-24,2026-06,Qua,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,2.0,2.0,Não
+2026-06-24 12:32:47,2026-06-24,2026-06,Qua,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-06-24 12:28:54,2026-06-24,2026-06,Qua,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,29.0,29.0,Não
+2026-06-24 11:39:03,2026-06-24,2026-06,Qua,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.5,13.5,Não
+2026-06-24 10:55:07,2026-06-24,2026-06,Qua,10,Entrada,Pago,Venda,Venda,Venda,Transferência,6.0,6.0,Não
+2026-06-24 09:35:41,2026-06-24,2026-06,Qua,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.99,5.99,Não
+2026-06-23 17:56:44,2026-06-23,2026-06,Ter,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-06-23 14:37:01,2026-06-23,2026-06,Ter,14,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,214.99,214.99,Sim (Entrada Paga)
+2026-06-23 13:34:23,2026-06-23,2026-06,Ter,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-06-23 13:27:58,2026-06-23,2026-06,Ter,13,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),IPTU,Não informado,80.0,-80.0,Não
+2026-06-23 13:26:22,2026-06-23,2026-06,Ter,13,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sacola,Não informado,38.0,-38.0,Não
+2026-06-23 13:26:16,2026-06-23,2026-06,Ter,13,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,22.0,-22.0,Não
+2026-06-23 13:22:50,2026-06-23,2026-06,Ter,13,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Mdf,Não informado,139.0,-139.0,Não
+2026-06-23 11:41:43,2026-06-23,2026-06,Ter,11,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Mei,Não informado,82.05,-82.05,Não
+2026-06-23 11:07:46,2026-06-23,2026-06,Ter,11,Entrada,Pago,Venda,Venda,Venda,Transferência,10.49,10.49,Não
+2026-06-23 11:06:39,2026-06-23,2026-06,Ter,11,Entrada,Pago,Venda,Venda,Venda,Transferência,10.0,10.0,Não
+2026-06-23 11:03:46,2026-06-23,2026-06,Ter,11,Entrada,Pago,Venda,Venda,Venda,Transferência,7.5,7.5,Não
+2026-06-23 11:01:49,2026-06-23,2026-06,Ter,11,Entrada,Pago,Venda,Venda,Venda,"Transferência, Dinheiro",95.98,95.98,Sim (Entrada Paga)
+2026-06-23 10:24:34,2026-06-23,2026-06,Ter,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-06-22 17:56:48,2026-06-22,2026-06,Seg,17,Entrada,Pago,Venda,Venda,Venda,Transferência,19.99,19.99,Não
+2026-06-22 17:38:54,2026-06-22,2026-06,Seg,17,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.4,16.4,Não
+2026-06-22 17:38:54,2026-06-22,2026-06,Seg,17,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,16.4,16.4,Não
+2026-06-22 16:51:54,2026-06-22,2026-06,Seg,16,Entrada,Pago,Venda,Venda,Venda,"Transferência, Dinheiro",95.98,95.98,Sim (Entrada Paga)
+2026-06-22 15:52:18,2026-06-22,2026-06,Seg,15,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Dinheiro,100.0,-100.0,Não
+2026-06-22 15:41:50,2026-06-22,2026-06,Seg,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,32.58,32.58,Não
+2026-06-22 15:39:59,2026-06-22,2026-06,Seg,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-06-22 15:37:44,2026-06-22,2026-06,Seg,15,Entrada,Pago,Venda,Venda,Venda,Transferência,5.5,5.5,Não
+2026-06-22 15:32:03,2026-06-22,2026-06,Seg,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,41.98,41.98,Não
+2026-06-22 14:06:31,2026-06-22,2026-06,Seg,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,12.0,12.0,Não
+2026-06-22 13:04:44,2026-06-22,2026-06,Seg,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,23.98,23.98,Não
+2026-06-22 11:04:44,2026-06-22,2026-06,Seg,11,Entrada,Pago,Venda,Venda,Venda,"Carteira eletrônica, Transferência",33.9,33.9,Não
+2026-06-22 11:00:52,2026-06-22,2026-06,Seg,11,Entrada,Pago,Venda,Venda,Venda,Transferência,407.03,407.03,Sim (Entrada Paga)
+2026-06-22 00:00:00,2026-06-22,2026-06,Seg,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Café,Não informado,66.89,-66.89,Não
+2026-06-20 16:47:36,2026-06-20,2026-06,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,11.0,11.0,Não
+2026-06-20 16:47:36,2026-06-20,2026-06,Sáb,16,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Dinheiro,11.0,11.0,Não
+2026-06-20 15:30:36,2026-06-20,2026-06,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Transferência,25.98,25.98,Não
+2026-06-20 15:24:56,2026-06-20,2026-06,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,58.0,58.0,Sim (Entrada Paga)
+2026-06-20 14:37:03,2026-06-20,2026-06,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.2,8.2,Não
+2026-06-19 17:49:44,2026-06-19,2026-06,Sex,17,Entrada,Pago,Venda,Venda,Venda,Transferência,55.0,55.0,Sim (Entrada Paga)
+2026-06-19 17:20:01,2026-06-19,2026-06,Sex,17,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,8.2,8.2,Não
+2026-06-19 17:20:00,2026-06-19,2026-06,Sex,17,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,8.2,8.2,Não
+2026-06-19 16:48:27,2026-06-19,2026-06,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,16.5,16.5,Não
+2026-06-19 16:48:26,2026-06-19,2026-06,Sex,16,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,16.5,16.5,Não
+2026-06-19 16:34:21,2026-06-19,2026-06,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,8.2,8.2,Não
+2026-06-19 16:34:20,2026-06-19,2026-06,Sex,16,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,8.2,8.2,Não
+2026-06-19 16:05:06,2026-06-19,2026-06,Sex,16,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,15.1,15.1,Não
+2026-06-19 16:05:06,2026-06-19,2026-06,Sex,16,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,15.1,15.1,Não
+2026-06-18 17:23:33,2026-06-18,2026-06,Qui,17,Entrada,Pago,Venda,Venda,Venda,Transferência,11.5,11.5,Não
+2026-06-18 17:23:02,2026-06-18,2026-06,Qui,17,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,40.0,40.0,Não
+2026-06-18 16:24:52,2026-06-18,2026-06,Qui,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,30.5,30.5,Não
+2026-06-18 13:50:12,2026-06-18,2026-06,Qui,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.0,13.0,Não
+2026-06-18 11:59:30,2026-06-18,2026-06,Qui,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,4.0,4.0,Não
+2026-06-18 11:59:09,2026-06-18,2026-06,Qui,11,Entrada,Pago,Venda,Venda,Venda,Transferência,23.67,23.67,Não
+2026-06-18 10:50:38,2026-06-18,2026-06,Qui,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,11.5,11.5,Não
+2026-06-18 09:08:58,2026-06-18,2026-06,Qui,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-06-17 16:44:24,2026-06-17,2026-06,Qua,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,8.0,8.0,Não
+2026-06-17 16:07:48,2026-06-17,2026-06,Qua,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.5,1.5,Não
+2026-06-17 15:20:14,2026-06-17,2026-06,Qua,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-06-17 14:10:38,2026-06-17,2026-06,Qua,14,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,40.4,40.4,Não
+2026-06-17 14:10:37,2026-06-17,2026-06,Qua,14,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,40.4,40.4,Não
+2026-06-17 13:30:05,2026-06-17,2026-06,Qua,13,Entrada,Pago,Venda,Venda,Venda,Transferência,6.6,6.6,Não
+2026-06-17 13:19:48,2026-06-17,2026-06,Qua,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-06-17 13:16:30,2026-06-17,2026-06,Qua,13,Entrada,Pago,Venda,Venda,Venda,Transferência,18.5,18.5,Não
+2026-06-17 12:10:22,2026-06-17,2026-06,Qua,12,Entrada,Pago,Venda,Venda,Venda,Dinheiro,40.0,40.0,Não
+2026-06-17 11:49:02,2026-06-17,2026-06,Qua,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,24.3,24.3,Não
+2026-06-17 11:12:17,2026-06-17,2026-06,Qua,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-06-17 09:39:41,2026-06-17,2026-06,Qua,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-06-16 17:58:56,2026-06-16,2026-06,Ter,17,Saída,Pago,Compra / Insumos,Compra,Pagamento 10.07.26,Cartão de débito,779.6,-779.6,Sim (Saída Paga)
+2026-06-16 17:35:28,2026-06-16,2026-06,Ter,17,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,779.6,-779.6,Sim (Saída Paga)
+2026-06-16 15:05:53,2026-06-16,2026-06,Ter,15,Entrada,Pago,Venda,Venda,Venda,Transferência,14.0,14.0,Não
+2026-06-16 12:17:56,2026-06-16,2026-06,Ter,12,Entrada,Pago,Venda,Venda,Venda,Transferência,348.04,348.04,Sim (Entrada Paga)
+2026-06-16 11:18:08,2026-06-16,2026-06,Ter,11,Entrada,Pago,Venda,Venda,Venda,Crédito do cliente,148.69,148.69,Sim (Entrada Paga)
+2026-06-16 11:18:07,2026-06-16,2026-06,Ter,11,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,148.69,148.69,Sim (Entrada Paga)
+2026-06-16 09:50:35,2026-06-16,2026-06,Ter,9,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-06-16 00:00:00,2026-06-16,2026-06,Ter,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,4.7,-4.7,Não
+2026-06-16 00:00:00,2026-06-16,2026-06,Ter,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,12.89,-12.89,Não
+2026-06-15 16:20:02,2026-06-15,2026-06,Seg,16,Entrada,Pago,Venda,Venda,Venda,Transferência,5.0,5.0,Não
+2026-06-15 15:09:52,2026-06-15,2026-06,Seg,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,22.8,22.8,Não
+2026-06-15 14:20:34,2026-06-15,2026-06,Seg,14,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,811.4,811.4,Sim (Entrada Paga)
+2026-06-15 14:19:04,2026-06-15,2026-06,Seg,14,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,12.95,-12.95,Não
+2026-06-15 14:04:38,2026-06-15,2026-06,Seg,14,Entrada,Pago,Venda,Venda,Venda,Transferência,20.5,20.5,Não
+2026-06-15 13:57:28,2026-06-15,2026-06,Seg,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,20.5,20.5,Não
+2026-06-15 13:57:06,2026-06-15,2026-06,Seg,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,12.3,12.3,Não
+2026-06-15 12:15:26,2026-06-15,2026-06,Seg,12,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,16.0,16.0,Não
+2026-06-15 11:19:24,2026-06-15,2026-06,Seg,11,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-06-15 11:05:21,2026-06-15,2026-06,Seg,11,Entrada,Pago,Venda,Venda,Venda,Transferência,22.0,22.0,Não
+2026-06-15 11:02:42,2026-06-15,2026-06,Seg,11,Entrada,Pago,Venda,Venda,Venda,Transferência,58.0,58.0,Sim (Entrada Paga)
+2026-06-15 09:51:00,2026-06-15,2026-06,Seg,9,Saída,Pago,Retirada de caixa,Retirada de caixa,Sacola e durex,Dinheiro,11.0,-11.0,Não
+2026-06-13 16:15:49,2026-06-13,2026-06,Sáb,16,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,5.99,5.99,Não
+2026-06-13 15:01:40,2026-06-13,2026-06,Sáb,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.99,14.99,Não
+2026-06-13 14:00:28,2026-06-13,2026-06,Sáb,14,Entrada,Pago,Venda,Venda,Venda,Transferência,30.98,30.98,Não
+2026-06-13 13:51:11,2026-06-13,2026-06,Sáb,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,20.0,20.0,Não
+2026-06-13 12:52:27,2026-06-13,2026-06,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-06-13 12:05:25,2026-06-13,2026-06,Sáb,12,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,45.0,45.0,Não
+2026-06-13 11:15:31,2026-06-13,2026-06,Sáb,11,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,3.0,3.0,Não
+2026-06-13 10:57:24,2026-06-13,2026-06,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.52,13.52,Não
+2026-06-13 10:48:24,2026-06-13,2026-06,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,1.5,1.5,Não
+2026-06-13 10:20:30,2026-06-13,2026-06,Sáb,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,43.98,43.98,Não
+2026-06-13 09:29:55,2026-06-13,2026-06,Sáb,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,5.6,5.6,Não
+2026-06-13 06:31:56,2026-06-13,2026-06,Sáb,6,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,53.11,53.11,Sim (Entrada Paga)
+2026-06-12 17:35:56,2026-06-12,2026-06,Sex,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Sem descrição,Dinheiro,2.2,-2.2,Não
+2026-06-12 17:30:02,2026-06-12,2026-06,Sex,17,Entrada,Pago,Venda,Venda,Venda,Transferência,16.0,16.0,Não
+2026-06-12 16:14:16,2026-06-12,2026-06,Sex,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,2.0,2.0,Não
+2026-06-12 15:53:46,2026-06-12,2026-06,Sex,15,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,110.0,-110.0,Não
+2026-06-12 13:55:18,2026-06-12,2026-06,Sex,13,Saída,Pago,Retirada de caixa,Retirada de caixa,Almoço,Dinheiro,26.0,-26.0,Não
+2026-06-12 11:39:48,2026-06-12,2026-06,Sex,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.0,3.0,Não
+2026-06-12 11:31:51,2026-06-12,2026-06,Sex,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.0,16.0,Não
+2026-06-12 10:43:38,2026-06-12,2026-06,Sex,10,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,13.0,13.0,Não
+2026-06-12 09:55:14,2026-06-12,2026-06,Sex,9,Entrada,Pago,Venda,Venda,Venda,Dinheiro,51.99,51.99,Sim (Entrada Paga)
+2026-06-12 09:42:01,2026-06-12,2026-06,Sex,9,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,1.5,1.5,Não
+2026-06-12 09:41:46,2026-06-12,2026-06,Sex,9,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,37.5,37.5,Não
+2026-06-11 18:19:38,2026-06-11,2026-06,Qui,18,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,506.42,-506.42,Sim (Saída Paga)
+2026-06-11 18:08:12,2026-06-11,2026-06,Qui,18,Entrada,Pago,Venda,Venda,Venda,Dinheiro,10.0,10.0,Não
+2026-06-11 17:55:53,2026-06-11,2026-06,Qui,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Alimentação indi,Dinheiro,10.0,-10.0,Não
+2026-06-11 17:47:24,2026-06-11,2026-06,Qui,17,Entrada,Pago,Venda,Venda,Venda,Transferência,8.0,8.0,Não
+2026-06-11 17:05:17,2026-06-11,2026-06,Qui,17,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,178.0,-178.0,Não
+2026-06-11 16:56:48,2026-06-11,2026-06,Qui,16,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,209.7,-209.7,Não
+2026-06-11 16:51:13,2026-06-11,2026-06,Qui,16,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,227.2,-227.2,Não
+2026-06-11 16:44:15,2026-06-11,2026-06,Qui,16,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,156.0,-156.0,Não
+2026-06-11 16:37:38,2026-06-11,2026-06,Qui,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,7.0,7.0,Não
+2026-06-11 16:07:04,2026-06-11,2026-06,Qui,16,Entrada,Pago,Venda,Venda,Venda,Dinheiro,20.7,20.7,Não
+2026-06-11 11:26:57,2026-06-11,2026-06,Qui,11,Entrada,Pago,Venda,Venda,Venda,Transferência,32.0,32.0,Não
+2026-06-11 09:41:29,2026-06-11,2026-06,Qui,9,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,15.0,15.0,Não
+2026-06-11 09:26:04,2026-06-11,2026-06,Qui,9,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,266.28,-266.28,Não
+2026-06-11 09:05:37,2026-06-11,2026-06,Qui,9,Entrada,Pago,Venda,Venda,Venda,Transferência,15.0,15.0,Não
+2026-06-11 00:00:00,2026-06-11,2026-06,Qui,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Charuto,Não informado,220.0,-220.0,Não
+2026-06-11 00:00:00,2026-06-11,2026-06,Qui,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Yimi,Não informado,64.55,-64.55,Não
+2026-06-11 00:00:00,2026-06-11,2026-06,Qui,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,9.9,-9.9,Não
+2026-06-10 17:52:21,2026-06-10,2026-06,Qua,17,Saída,Pago,Retirada de caixa,Retirada de caixa,Sem descrição,Dinheiro,22.0,-22.0,Não
+2026-06-10 17:51:14,2026-06-10,2026-06,Qua,17,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Aluguel e água,Não informado,620.0,-620.0,Sim (Saída Paga)
+2026-06-10 17:37:02,2026-06-10,2026-06,Qua,17,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-06-10 17:34:55,2026-06-10,2026-06,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,28.99,28.99,Não
+2026-06-10 17:32:49,2026-06-10,2026-06,Qua,17,Entrada,Pago,Venda,Venda,Venda,Transferência,15.0,15.0,Não
+2026-06-10 17:32:20,2026-06-10,2026-06,Qua,17,Entrada,Pago,Venda,Venda,Venda,Transferência,15.0,15.0,Não
+2026-06-10 17:32:02,2026-06-10,2026-06,Qua,17,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,55.89,55.89,Sim (Entrada Paga)
+2026-06-10 15:46:51,2026-06-10,2026-06,Qua,15,Entrada,Pago,Venda,Venda,Venda,Dinheiro,16.4,16.4,Não
+2026-06-10 15:08:40,2026-06-10,2026-06,Qua,15,Entrada,Pago,Venda,Venda,Venda,"Transferência, Crédito do cliente",32.7,32.7,Não
+2026-06-10 15:08:40,2026-06-10,2026-06,Qua,15,Entrada,Pago,Receitas / Outros (8588fd10),Outro (8588fd10),Abono,Transferência,12.2,12.2,Não
+2026-06-10 15:08:00,2026-06-10,2026-06,Qua,15,Entrada,Pago,Venda,Venda,Venda,Transferência,39.3,39.3,Não
+2026-06-10 14:07:43,2026-06-10,2026-06,Qua,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,3.99,3.99,Não
+2026-06-10 14:02:20,2026-06-10,2026-06,Qua,14,Entrada,Pago,Venda,Venda,Venda,Dinheiro,7.5,7.5,Não
+2026-06-10 13:40:51,2026-06-10,2026-06,Qua,13,Entrada,Pago,Venda,Venda,Venda,Transferência,14.99,14.99,Não
+2026-06-10 13:40:43,2026-06-10,2026-06,Qua,13,Entrada,Pago,Venda,Venda,Venda,Transferência,14.99,14.99,Não
+2026-06-10 13:34:10,2026-06-10,2026-06,Qua,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,8.0,8.0,Não
+2026-06-10 13:33:35,2026-06-10,2026-06,Qua,13,Entrada,Pago,Venda,Venda,Venda,Dinheiro,4.0,4.0,Não
+2026-06-10 13:32:03,2026-06-10,2026-06,Qua,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,15.0,15.0,Não
+2026-06-10 13:31:46,2026-06-10,2026-06,Qua,13,Entrada,Pago,Venda,Venda,Venda,Transferência,4.0,4.0,Não
+2026-06-10 11:25:22,2026-06-10,2026-06,Qua,11,Entrada,Pago,Venda,Venda,Venda,Dinheiro,21.49,21.49,Não
+2026-06-10 10:28:58,2026-06-10,2026-06,Qua,10,Entrada,Pago,Venda,Venda,Venda,Dinheiro,6.0,6.0,Não
+2026-06-10 00:00:00,2026-06-10,2026-06,Qua,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,22.0,-22.0,Não
+2026-06-09 19:29:41,2026-06-09,2026-06,Ter,19,Entrada,Pago,Venda,Venda,Venda,Transferência,59.39,59.39,Sim (Entrada Paga)
+2026-06-09 19:15:59,2026-06-09,2026-06,Ter,19,Entrada,Pago,Venda,Venda,Venda,Transferência,42.38,42.38,Não
+2026-06-09 18:51:04,2026-06-09,2026-06,Ter,18,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,19.6,-19.6,Não
+2026-06-09 18:47:26,2026-06-09,2026-06,Ter,18,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Caridade,Não informado,1.0,-1.0,Não
+2026-06-09 18:11:25,2026-06-09,2026-06,Ter,18,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Dinheiro,140.5,-140.5,Não
+2026-06-09 17:59:22,2026-06-09,2026-06,Ter,17,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Dinheiro,182.0,-182.0,Não
+2026-06-09 17:53:25,2026-06-09,2026-06,Ter,17,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,76.59,0.0,Não
+2026-06-09 17:50:49,2026-06-09,2026-06,Ter,17,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Dinheiro,343.0,-343.0,Não
+2026-06-09 17:26:30,2026-06-09,2026-06,Ter,17,Entrada,Pago,Venda,Venda,Venda,Transferência,15.99,15.99,Não
+2026-06-09 16:41:09,2026-06-09,2026-06,Ter,16,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,114.38,114.38,Sim (Entrada Paga)
+2026-06-09 16:39:22,2026-06-09,2026-06,Ter,16,Entrada,Pago,Venda,Venda,Venda,Cartão de crédito,46.09,46.09,Não
+2026-06-09 15:21:05,2026-06-09,2026-06,Ter,15,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,14.0,14.0,Não
+2026-06-09 13:43:09,2026-06-09,2026-06,Ter,13,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,100.0,100.0,Sim (Entrada Paga)
+2026-06-09 13:39:41,2026-06-09,2026-06,Ter,13,Entrada,Pago,Venda,Venda,Venda,Transferência,34.19,34.19,Não
+2026-06-09 13:38:24,2026-06-09,2026-06,Ter,13,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,2075.89,2075.89,Sim (Entrada Paga)
+2026-06-09 13:36:59,2026-06-09,2026-06,Ter,13,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,700.0,700.0,Sim (Entrada Paga)
+2026-06-09 13:15:55,2026-06-09,2026-06,Ter,13,Entrada,Pago,Venda,Venda,Venda,Cartão de débito,11.99,11.99,Não
+2026-06-09 12:53:39,2026-06-09,2026-06,Ter,12,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,1544.12,-1544.12,Sim (Saída Paga)
+2026-06-09 10:42:34,2026-06-09,2026-06,Ter,10,Saída,Pago,Compra / Insumos,Compra,Compra (Purchase),Cartão de débito,39.05,-39.05,Não
+2026-06-09 10:33:59,2026-06-09,2026-06,Ter,10,Entrada,Pago,Venda,Venda,Venda,Transferência,1.25,1.25,Não
+2026-06-09 10:15:40,2026-06-09,2026-06,Ter,10,Entrada,Pago,Venda,Venda,Venda,Transferência,2.0,2.0,Não
+2026-06-09 09:56:37,2026-06-09,2026-06,Ter,9,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,1398.3,1398.3,Sim (Entrada Paga)
+2026-06-09 09:56:10,2026-06-09,2026-06,Ter,9,Entrada,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,431.15,431.15,Sim (Entrada Paga)
+2026-06-09 00:00:00,2026-06-09,2026-06,Ter,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Mouse,Não informado,48.0,-48.0,Não
+2026-06-09 00:00:00,2026-06-09,2026-06,Ter,0,Saída,Pago,Operação / Outros (85d01c08),Outro (85d01c08),Sem descrição,Não informado,23.69,-23.69,Não
+2026-06-04 18:25:24,2026-06-04,2026-06,Qui,18,Entrada,Pendente,Venda,Venda,Venda,Crédito do cliente,1000.0,0.0,Não
