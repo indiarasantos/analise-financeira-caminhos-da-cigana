@@ -1,6 +1,10 @@
 # Organização e Análise Financeira de um Pequeno Negócio Local
 
-**Atividade Extensionista II — Tecnologia Aplicada à Inclusão Digital** **Instituição:** Centro Universitário Internacional UNINTER — Escola Superior Politécnica (ESP) **Curso:** CST em Ciência de Dados **Aluna:** Indiara dos Santos da Silva | **RU:** 5114603 **Local de Aplicação:** Caminhos da Cigana — Mesquita / Rio de Janeiro **Alinhamento com ODS:** ODS 08 — Trabalho Decente e Crescimento Econômico
+**Atividade Extensionista II — Tecnologia Aplicada à Inclusão Digital**
+**Instituição:** Centro Universitário Internacional UNINTER — Escola Superior Politécnica (ESP)
+**Curso:** CST em Ciência de Dados **Aluna:** Indiara dos Santos da Silva | **RU:** 5114603
+**Local de Aplicação:** Caminhos da Cigana — Mesquita / Rio de Janeiro
+**Alinhamento com ODS:** ODS 08 — Trabalho Decente e Crescimento Econômico
 
 ---
 
